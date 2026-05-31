@@ -1,0 +1,1001 @@
+Transaction_ID,Date,Time,Product_ID,Product_Name,Category,Size,Color,Quantity,Unit_Price,Discount_Amount,Total_Revenue,Branch,Payment_Method,Customer_Type,Rating
+TX-50001,2025-01-01,18:07,PROD-1022,Beanie,Accessories,,Burgundy,2,16.86,0.0,33.72,Digital Branch,PayPal,Returning,4.5
+TX-50002,2025-01-01,19:17,PROD-1006,Sweater,Topwear,M,White,2,30.46,0.0,60.92,Digital Branch,Cash,Returning,3.5
+TX-50003,2025-01-02,11:08,PROD-1014,Blazer,Outerwear,M,White,1,86.48,0.0,86.48,Digital Branch,PayPal,New,3.9
+TX-50004,2025-01-02,09:43,PROD-1020,Track Jacket,Activewear,XS,Beige,2,55.84,0.0,111.68,Digital Branch,Cash,Returning,3.8
+TX-50005,2025-01-02,16:05,PROD-1001,T-Shirt,Topwear,XS,White,2,40.98,0.0,81.96,New York Branch,Credit Card,Returning,4.6
+TX-50006,2025-01-02,14:02,PROD-1024,Baseball Cap,Accessories,,Classic Matt,1,14.71,2.94,11.77,Digital Branch,Credit Card,Returning,4.5
+TX-50007,2025-01-03,09:13,PROD-1018,Sports Bra,Activewear,S,Classic Matt,1,41.35,0.0,41.35,Digital Branch,Apple Pay,Returning,4.8
+TX-50008,2025-01-03,16:38,PROD-1015,Winter Coat,Outerwear,S,Olive Green,1,139.31,0.0,139.31,New York Branch,Apple Pay,New,3.6
+TX-50009,2025-01-03,16:12,PROD-1004,Blouse,Topwear,S,Burgundy,1,47.29,0.0,47.29,Digital Branch,Credit Card,Returning,4.1
+TX-50010,2025-01-04,18:44,PROD-1012,Joggers,Bottomwear,XS,Black,1,53.6,0.0,53.6,New York Branch,Apple Pay,Returning,3.5
+TX-50011,2025-01-04,14:14,PROD-1003,Formal Shirt,Topwear,XS,Beige,3,43.4,13.02,117.18,New York Branch,PayPal,New,3.8
+TX-50012,2025-01-05,17:17,PROD-1009,Formal Trousers,Bottomwear,XL,Light Blue,2,48.81,0.0,97.62,Digital Branch,PayPal,Returning,4.3
+TX-50013,2025-01-05,21:00,PROD-1007,Jeans,Bottomwear,L,Light Blue,1,41.05,0.0,41.05,Digital Branch,Cash,New,3.5
+TX-50014,2025-01-06,20:10,PROD-1022,Beanie,Accessories,,Classic Matt,2,16.86,0.0,33.72,New York Branch,PayPal,Returning,3.8
+TX-50015,2025-01-06,14:21,PROD-1022,Beanie,Accessories,,Charcoal,1,16.86,0.0,16.86,New York Branch,Credit Card,Returning,4.5
+TX-50016,2025-01-08,10:13,PROD-1009,Formal Trousers,Bottomwear,XS,Light Blue,1,48.81,0.0,48.81,Los Angeles Branch,Cash,Returning,4.3
+TX-50017,2025-01-08,13:06,PROD-1016,Windbreaker,Outerwear,M,Classic Matt,1,136.49,0.0,136.49,Digital Branch,Apple Pay,Returning,3.8
+TX-50018,2025-01-08,14:06,PROD-1018,Sports Bra,Activewear,XS,Burgundy,1,41.35,0.0,41.35,Digital Branch,Cash,Returning,4.4
+TX-50019,2025-01-10,21:22,PROD-1020,Track Jacket,Activewear,L,Beige,1,55.84,0.0,55.84,Digital Branch,PayPal,New,4.7
+TX-50020,2025-01-10,12:51,PROD-1012,Joggers,Bottomwear,S,Charcoal,2,53.6,0.0,107.2,Digital Branch,PayPal,New,3.5
+TX-50021,2025-01-10,19:29,PROD-1009,Formal Trousers,Bottomwear,XL,Light Blue,1,48.81,0.0,48.81,New York Branch,Apple Pay,Returning,4.7
+TX-50022,2025-01-11,09:59,PROD-1006,Sweater,Topwear,XXL,Charcoal,1,30.46,0.0,30.46,New York Branch,PayPal,Returning,4.5
+TX-50023,2025-01-12,09:35,PROD-1011,Skirts,Bottomwear,XXL,Classic Matt,1,72.22,0.0,72.22,Los Angeles Branch,Cash,Returning,4.0
+TX-50024,2025-01-12,21:40,PROD-1023,Socks Pack,Accessories,,Light Blue,1,14.35,0.0,14.35,Digital Branch,Credit Card,Returning,3.7
+TX-50025,2025-01-12,21:23,PROD-1008,Chinos,Bottomwear,XXL,Light Blue,1,65.99,0.0,65.99,Los Angeles Branch,Cash,Returning,4.9
+TX-50026,2025-01-14,11:45,PROD-1011,Skirts,Bottomwear,XS,Classic Matt,1,72.22,0.0,72.22,Digital Branch,Cash,Returning,4.0
+TX-50027,2025-01-14,08:42,PROD-1014,Blazer,Outerwear,L,Black,1,86.48,0.0,86.48,Digital Branch,Apple Pay,New,3.6
+TX-50028,2025-01-14,20:18,PROD-1005,Hoodie,Topwear,M,Black,2,35.54,0.0,71.08,Los Angeles Branch,Credit Card,New,3.6
+TX-50029,2025-01-15,21:14,PROD-1016,Windbreaker,Outerwear,M,White,1,136.49,0.0,136.49,New York Branch,PayPal,Returning,4.8
+TX-50030,2025-01-15,09:24,PROD-1008,Chinos,Bottomwear,L,Charcoal,1,65.99,0.0,65.99,Digital Branch,Credit Card,New,4.4
+TX-50031,2025-01-15,15:40,PROD-1005,Hoodie,Topwear,XL,Navy Blue,1,35.54,0.0,35.54,Los Angeles Branch,Apple Pay,New,4.7
+TX-50032,2025-01-15,13:10,PROD-1016,Windbreaker,Outerwear,XS,Black,1,136.49,27.3,109.19,New York Branch,Cash,Returning,4.6
+TX-50033,2025-01-16,13:13,PROD-1016,Windbreaker,Outerwear,XL,Navy Blue,1,136.49,0.0,136.49,Los Angeles Branch,PayPal,New,4.3
+TX-50034,2025-01-16,12:44,PROD-1011,Skirts,Bottomwear,M,Burgundy,1,72.22,0.0,72.22,Digital Branch,Cash,Returning,5.0
+TX-50035,2025-01-16,18:41,PROD-1003,Formal Shirt,Topwear,XS,Beige,1,43.4,0.0,43.4,New York Branch,Apple Pay,Returning,4.1
+TX-50036,2025-01-16,17:40,PROD-1002,Casual Shirt,Topwear,L,Beige,1,31.87,7.97,23.9,Digital Branch,Credit Card,Returning,4.3
+TX-50037,2025-01-17,16:46,PROD-1024,Baseball Cap,Accessories,,Navy Blue,3,14.71,0.0,44.13,Digital Branch,Cash,New,4.7
+TX-50038,2025-01-17,10:29,PROD-1012,Joggers,Bottomwear,XS,Beige,1,53.6,0.0,53.6,New York Branch,Cash,New,4.4
+TX-50039,2025-01-17,12:59,PROD-1011,Skirts,Bottomwear,XL,White,1,72.22,0.0,72.22,New York Branch,PayPal,Returning,4.8
+TX-50040,2025-01-17,19:35,PROD-1015,Winter Coat,Outerwear,M,Charcoal,1,139.31,13.93,125.38,New York Branch,PayPal,Returning,4.4
+TX-50041,2025-01-17,18:20,PROD-1011,Skirts,Bottomwear,S,White,1,72.22,0.0,72.22,Digital Branch,Cash,New,4.6
+TX-50042,2025-01-18,20:49,PROD-1010,Shorts,Bottomwear,M,Black,1,72.37,14.47,57.9,New York Branch,Cash,New,3.6
+TX-50043,2025-01-18,11:52,PROD-1007,Jeans,Bottomwear,XXL,Beige,1,41.05,0.0,41.05,New York Branch,Cash,New,3.8
+TX-50044,2025-01-18,20:20,PROD-1010,Shorts,Bottomwear,XL,Black,1,72.37,0.0,72.37,Digital Branch,Apple Pay,Returning,3.9
+TX-50045,2025-01-19,12:04,PROD-1018,Sports Bra,Activewear,XS,Light Blue,1,41.35,0.0,41.35,Los Angeles Branch,PayPal,Returning,3.6
+TX-50046,2025-01-19,17:56,PROD-1018,Sports Bra,Activewear,S,Burgundy,1,41.35,0.0,41.35,Los Angeles Branch,Apple Pay,Returning,3.8
+TX-50047,2025-01-20,13:13,PROD-1003,Formal Shirt,Topwear,S,Black,1,43.4,8.68,34.72,Digital Branch,Apple Pay,Returning,3.7
+TX-50048,2025-01-21,15:25,PROD-1005,Hoodie,Topwear,XS,Light Blue,1,35.54,0.0,35.54,New York Branch,Cash,New,3.9
+TX-50049,2025-01-22,18:29,PROD-1011,Skirts,Bottomwear,L,Navy Blue,1,72.22,0.0,72.22,Digital Branch,Apple Pay,Returning,4.5
+TX-50050,2025-01-22,12:08,PROD-1014,Blazer,Outerwear,L,Black,2,86.48,0.0,172.96,Digital Branch,Cash,Returning,4.0
+TX-50051,2025-01-22,19:35,PROD-1008,Chinos,Bottomwear,XL,Light Blue,1,65.99,0.0,65.99,Digital Branch,Credit Card,New,4.1
+TX-50052,2025-01-22,12:47,PROD-1024,Baseball Cap,Accessories,,Beige,1,14.71,0.0,14.71,Digital Branch,PayPal,New,3.8
+TX-50053,2025-01-23,14:57,PROD-1008,Chinos,Bottomwear,M,Navy Blue,1,65.99,0.0,65.99,Digital Branch,PayPal,Returning,3.9
+TX-50054,2025-01-23,14:23,PROD-1002,Casual Shirt,Topwear,XXL,Beige,2,31.87,15.94,47.8,Digital Branch,Cash,Returning,4.9
+TX-50055,2025-01-23,10:32,PROD-1023,Socks Pack,Accessories,,Light Blue,1,14.35,0.0,14.35,Digital Branch,Cash,New,4.5
+TX-50056,2025-01-24,09:48,PROD-1002,Casual Shirt,Topwear,XXL,Navy Blue,1,31.87,0.0,31.87,Digital Branch,PayPal,Returning,4.4
+TX-50057,2025-01-24,21:07,PROD-1004,Blouse,Topwear,XXL,Light Blue,2,47.29,18.92,75.66,New York Branch,Apple Pay,New,3.8
+TX-50058,2025-01-25,18:10,PROD-1021,Leather Belt,Accessories,,Olive Green,1,24.97,0.0,24.97,Digital Branch,Cash,Returning,4.6
+TX-50059,2025-01-25,18:27,PROD-1010,Shorts,Bottomwear,S,Burgundy,1,72.37,0.0,72.37,Digital Branch,Apple Pay,New,3.7
+TX-50060,2025-01-26,09:24,PROD-1004,Blouse,Topwear,S,Burgundy,1,47.29,0.0,47.29,New York Branch,Cash,Returning,4.1
+TX-50061,2025-01-26,17:29,PROD-1004,Blouse,Topwear,XS,Navy Blue,2,47.29,0.0,94.58,Los Angeles Branch,Cash,Returning,5.0
+TX-50062,2025-01-26,12:35,PROD-1006,Sweater,Topwear,XXL,Burgundy,1,30.46,7.62,22.84,Digital Branch,PayPal,New,4.5
+TX-50063,2025-01-27,08:43,PROD-1005,Hoodie,Topwear,XL,Burgundy,1,35.54,7.11,28.43,Los Angeles Branch,Credit Card,Returning,4.3
+TX-50064,2025-01-27,09:43,PROD-1021,Leather Belt,Accessories,,Olive Green,1,24.97,6.24,18.73,Digital Branch,Apple Pay,New,4.5
+TX-50065,2025-01-27,16:48,PROD-1021,Leather Belt,Accessories,,Navy Blue,1,24.97,0.0,24.97,New York Branch,Credit Card,Returning,4.8
+TX-50066,2025-01-27,20:41,PROD-1018,Sports Bra,Activewear,S,Navy Blue,1,41.35,0.0,41.35,Digital Branch,Credit Card,Returning,4.7
+TX-50067,2025-01-27,09:18,PROD-1003,Formal Shirt,Topwear,M,Burgundy,1,43.4,0.0,43.4,New York Branch,Apple Pay,New,3.8
+TX-50068,2025-01-28,10:29,PROD-1008,Chinos,Bottomwear,XS,Navy Blue,1,65.99,0.0,65.99,Digital Branch,Cash,New,3.5
+TX-50069,2025-01-29,19:56,PROD-1016,Windbreaker,Outerwear,M,Light Blue,1,136.49,34.12,102.37,Digital Branch,Cash,Returning,4.0
+TX-50070,2025-01-29,12:32,PROD-1004,Blouse,Topwear,S,Light Blue,1,47.29,0.0,47.29,New York Branch,Apple Pay,Returning,3.9
+TX-50071,2025-01-29,10:32,PROD-1010,Shorts,Bottomwear,M,Olive Green,1,72.37,0.0,72.37,Digital Branch,PayPal,New,3.8
+TX-50072,2025-01-29,09:55,PROD-1008,Chinos,Bottomwear,M,Black,1,65.99,16.5,49.49,Los Angeles Branch,PayPal,Returning,4.9
+TX-50073,2025-01-29,12:53,PROD-1011,Skirts,Bottomwear,L,Black,1,72.22,0.0,72.22,Digital Branch,PayPal,Returning,4.8
+TX-50074,2025-01-29,16:38,PROD-1021,Leather Belt,Accessories,,Olive Green,1,24.97,0.0,24.97,Los Angeles Branch,Apple Pay,Returning,4.0
+TX-50075,2025-01-30,10:23,PROD-1003,Formal Shirt,Topwear,M,Burgundy,1,43.4,0.0,43.4,New York Branch,Credit Card,New,4.5
+TX-50076,2025-01-31,10:34,PROD-1009,Formal Trousers,Bottomwear,S,Charcoal,1,48.81,0.0,48.81,New York Branch,Cash,New,4.1
+TX-50077,2025-01-31,16:58,PROD-1006,Sweater,Topwear,L,White,3,30.46,0.0,91.38,Digital Branch,PayPal,Returning,4.9
+TX-50078,2025-02-02,17:20,PROD-1019,Running Shorts,Activewear,XL,White,1,54.87,0.0,54.87,Digital Branch,Credit Card,New,4.2
+TX-50079,2025-02-02,08:07,PROD-1021,Leather Belt,Accessories,,White,1,24.97,0.0,24.97,Digital Branch,Apple Pay,Returning,3.9
+TX-50080,2025-02-03,13:56,PROD-1010,Shorts,Bottomwear,S,Beige,1,72.37,0.0,72.37,Los Angeles Branch,Cash,Returning,3.9
+TX-50081,2025-02-03,20:19,PROD-1005,Hoodie,Topwear,XL,Charcoal,2,35.54,0.0,71.08,Los Angeles Branch,PayPal,Returning,4.3
+TX-50082,2025-02-04,08:15,PROD-1019,Running Shorts,Activewear,XL,Classic Matt,1,54.87,0.0,54.87,Los Angeles Branch,Cash,Returning,3.9
+TX-50083,2025-02-04,17:05,PROD-1016,Windbreaker,Outerwear,XXL,Beige,1,136.49,0.0,136.49,Digital Branch,Apple Pay,Returning,4.4
+TX-50084,2025-02-04,19:31,PROD-1003,Formal Shirt,Topwear,XXL,Light Blue,1,43.4,0.0,43.4,New York Branch,Cash,Returning,4.8
+TX-50085,2025-02-04,09:48,PROD-1004,Blouse,Topwear,L,Black,1,47.29,0.0,47.29,Digital Branch,PayPal,Returning,4.1
+TX-50086,2025-02-05,20:08,PROD-1013,Denim Jacket,Outerwear,S,Charcoal,1,146.99,0.0,146.99,Digital Branch,Cash,New,3.8
+TX-50087,2025-02-05,18:30,PROD-1009,Formal Trousers,Bottomwear,XXL,Olive Green,1,48.81,0.0,48.81,Los Angeles Branch,Credit Card,New,5.0
+TX-50088,2025-02-05,10:16,PROD-1022,Beanie,Accessories,,Olive Green,1,16.86,0.0,16.86,Digital Branch,Apple Pay,Returning,4.3
+TX-50089,2025-02-05,21:38,PROD-1016,Windbreaker,Outerwear,M,Black,1,136.49,0.0,136.49,Digital Branch,Apple Pay,Returning,3.6
+TX-50090,2025-02-05,11:59,PROD-1018,Sports Bra,Activewear,XS,Classic Matt,1,41.35,0.0,41.35,Digital Branch,Credit Card,Returning,3.6
+TX-50091,2025-02-05,20:46,PROD-1021,Leather Belt,Accessories,,Black,2,24.97,0.0,49.94,New York Branch,Credit Card,Returning,3.7
+TX-50092,2025-02-06,11:45,PROD-1010,Shorts,Bottomwear,L,Light Blue,1,72.37,0.0,72.37,New York Branch,PayPal,Returning,4.4
+TX-50093,2025-02-06,14:42,PROD-1002,Casual Shirt,Topwear,M,Navy Blue,1,31.87,0.0,31.87,Los Angeles Branch,Cash,New,4.7
+TX-50094,2025-02-07,13:28,PROD-1001,T-Shirt,Topwear,XS,White,1,40.98,4.1,36.88,Digital Branch,Apple Pay,Returning,4.1
+TX-50095,2025-02-07,16:28,PROD-1013,Denim Jacket,Outerwear,L,Light Blue,1,146.99,0.0,146.99,Digital Branch,PayPal,Returning,3.6
+TX-50096,2025-02-07,11:14,PROD-1001,T-Shirt,Topwear,XL,Beige,3,40.98,0.0,122.94,Digital Branch,PayPal,Returning,4.1
+TX-50097,2025-02-08,13:01,PROD-1024,Baseball Cap,Accessories,,White,3,14.71,0.0,44.13,Digital Branch,Apple Pay,New,5.0
+TX-50098,2025-02-08,16:14,PROD-1022,Beanie,Accessories,,Black,2,16.86,0.0,33.72,New York Branch,Credit Card,Returning,4.3
+TX-50099,2025-02-08,11:00,PROD-1021,Leather Belt,Accessories,,White,1,24.97,0.0,24.97,Los Angeles Branch,Cash,Returning,5.0
+TX-50100,2025-02-08,19:40,PROD-1018,Sports Bra,Activewear,M,White,1,41.35,0.0,41.35,Digital Branch,Credit Card,Returning,4.8
+TX-50101,2025-02-08,11:04,PROD-1022,Beanie,Accessories,,Charcoal,2,16.86,0.0,33.72,Digital Branch,PayPal,Returning,3.5
+TX-50102,2025-02-09,08:55,PROD-1004,Blouse,Topwear,M,Navy Blue,1,47.29,4.73,42.56,New York Branch,Credit Card,New,4.6
+TX-50103,2025-02-09,09:32,PROD-1004,Blouse,Topwear,XS,Navy Blue,1,47.29,0.0,47.29,Los Angeles Branch,PayPal,Returning,4.5
+TX-50104,2025-02-09,12:42,PROD-1012,Joggers,Bottomwear,S,Charcoal,1,53.6,0.0,53.6,New York Branch,Cash,New,4.3
+TX-50105,2025-02-10,11:34,PROD-1016,Windbreaker,Outerwear,S,Charcoal,2,136.49,0.0,272.98,Los Angeles Branch,PayPal,Returning,3.9
+TX-50106,2025-02-10,19:59,PROD-1020,Track Jacket,Activewear,XL,Burgundy,1,55.84,0.0,55.84,New York Branch,PayPal,Returning,4.5
+TX-50107,2025-02-10,17:36,PROD-1017,Leggings,Activewear,S,Classic Matt,1,46.08,0.0,46.08,Digital Branch,Apple Pay,Returning,3.7
+TX-50108,2025-02-10,11:50,PROD-1014,Blazer,Outerwear,XL,Navy Blue,1,86.48,17.3,69.18,Los Angeles Branch,Apple Pay,Returning,4.2
+TX-50109,2025-02-11,20:26,PROD-1016,Windbreaker,Outerwear,XXL,Beige,1,136.49,0.0,136.49,Digital Branch,Credit Card,Returning,4.2
+TX-50110,2025-02-12,09:06,PROD-1016,Windbreaker,Outerwear,XL,Black,1,136.49,34.12,102.37,Digital Branch,PayPal,Returning,4.9
+TX-50111,2025-02-12,14:22,PROD-1019,Running Shorts,Activewear,S,Black,1,54.87,0.0,54.87,Los Angeles Branch,PayPal,Returning,4.8
+TX-50112,2025-02-13,14:29,PROD-1004,Blouse,Topwear,M,Navy Blue,1,47.29,0.0,47.29,New York Branch,Cash,New,3.9
+TX-50113,2025-02-13,19:03,PROD-1010,Shorts,Bottomwear,XXL,Classic Matt,1,72.37,0.0,72.37,New York Branch,Cash,Returning,4.3
+TX-50114,2025-02-13,18:41,PROD-1002,Casual Shirt,Topwear,M,Light Blue,1,31.87,0.0,31.87,New York Branch,Apple Pay,New,3.8
+TX-50115,2025-02-14,08:25,PROD-1007,Jeans,Bottomwear,XXL,Beige,2,41.05,0.0,82.1,Los Angeles Branch,PayPal,Returning,4.9
+TX-50116,2025-02-14,13:51,PROD-1022,Beanie,Accessories,,Beige,1,16.86,0.0,16.86,Digital Branch,Credit Card,Returning,4.8
+TX-50117,2025-02-15,09:15,PROD-1015,Winter Coat,Outerwear,M,Charcoal,1,139.31,0.0,139.31,Digital Branch,Credit Card,Returning,3.9
+TX-50118,2025-02-15,11:34,PROD-1004,Blouse,Topwear,S,Olive Green,1,47.29,0.0,47.29,Digital Branch,Apple Pay,New,4.5
+TX-50119,2025-02-15,10:27,PROD-1012,Joggers,Bottomwear,XS,Light Blue,1,53.6,0.0,53.6,Digital Branch,Credit Card,New,4.4
+TX-50120,2025-02-15,12:29,PROD-1005,Hoodie,Topwear,XXL,Burgundy,1,35.54,0.0,35.54,Digital Branch,Cash,New,3.7
+TX-50121,2025-02-16,21:59,PROD-1022,Beanie,Accessories,,Olive Green,3,16.86,0.0,50.58,Digital Branch,Credit Card,New,4.6
+TX-50122,2025-02-17,15:51,PROD-1021,Leather Belt,Accessories,,Burgundy,1,24.97,0.0,24.97,Digital Branch,PayPal,Returning,4.3
+TX-50123,2025-02-17,21:35,PROD-1010,Shorts,Bottomwear,L,Classic Matt,1,72.37,0.0,72.37,Los Angeles Branch,Cash,Returning,4.7
+TX-50124,2025-02-17,08:41,PROD-1019,Running Shorts,Activewear,XL,Burgundy,2,54.87,0.0,109.74,Los Angeles Branch,Cash,New,4.3
+TX-50125,2025-02-17,21:00,PROD-1023,Socks Pack,Accessories,,Beige,1,14.35,0.0,14.35,Digital Branch,Cash,New,3.5
+TX-50126,2025-02-18,20:54,PROD-1002,Casual Shirt,Topwear,S,Black,1,31.87,0.0,31.87,Los Angeles Branch,Cash,Returning,4.0
+TX-50127,2025-02-19,10:26,PROD-1002,Casual Shirt,Topwear,L,Charcoal,2,31.87,0.0,63.74,New York Branch,Apple Pay,Returning,3.5
+TX-50128,2025-02-19,15:13,PROD-1022,Beanie,Accessories,,Navy Blue,2,16.86,8.43,25.29,Digital Branch,Apple Pay,New,4.9
+TX-50129,2025-02-19,14:57,PROD-1015,Winter Coat,Outerwear,M,Beige,1,139.31,34.83,104.48,Digital Branch,Credit Card,Returning,4.8
+TX-50130,2025-02-22,10:24,PROD-1002,Casual Shirt,Topwear,XS,White,1,31.87,0.0,31.87,Digital Branch,Credit Card,Returning,4.7
+TX-50131,2025-02-22,14:16,PROD-1004,Blouse,Topwear,L,White,1,47.29,9.46,37.83,Digital Branch,Credit Card,New,4.0
+TX-50132,2025-02-22,20:50,PROD-1021,Leather Belt,Accessories,,Burgundy,3,24.97,0.0,74.91,Los Angeles Branch,Credit Card,Returning,3.6
+TX-50133,2025-02-23,12:27,PROD-1022,Beanie,Accessories,,Light Blue,1,16.86,0.0,16.86,Digital Branch,Credit Card,New,4.8
+TX-50134,2025-02-23,19:50,PROD-1017,Leggings,Activewear,M,White,1,46.08,4.61,41.47,New York Branch,Apple Pay,Returning,4.9
+TX-50135,2025-02-24,18:45,PROD-1018,Sports Bra,Activewear,XL,White,1,41.35,0.0,41.35,Los Angeles Branch,Apple Pay,Returning,3.6
+TX-50136,2025-02-24,10:12,PROD-1011,Skirts,Bottomwear,XS,Navy Blue,1,72.22,0.0,72.22,Digital Branch,Cash,Returning,4.2
+TX-50137,2025-02-24,11:03,PROD-1014,Blazer,Outerwear,XXL,Olive Green,1,86.48,0.0,86.48,New York Branch,Cash,New,3.6
+TX-50138,2025-02-24,19:34,PROD-1008,Chinos,Bottomwear,XL,Burgundy,1,65.99,13.2,52.79,Los Angeles Branch,PayPal,New,4.6
+TX-50139,2025-02-25,19:20,PROD-1006,Sweater,Topwear,M,White,2,30.46,15.23,45.69,New York Branch,Apple Pay,Returning,4.6
+TX-50140,2025-02-26,08:37,PROD-1014,Blazer,Outerwear,XXL,Charcoal,1,86.48,0.0,86.48,Digital Branch,Apple Pay,Returning,3.7
+TX-50141,2025-02-27,16:58,PROD-1014,Blazer,Outerwear,XS,Beige,1,86.48,0.0,86.48,Digital Branch,PayPal,Returning,4.2
+TX-50142,2025-02-27,16:10,PROD-1020,Track Jacket,Activewear,XL,Navy Blue,1,55.84,0.0,55.84,Los Angeles Branch,PayPal,New,4.3
+TX-50143,2025-02-27,16:05,PROD-1003,Formal Shirt,Topwear,L,Black,2,43.4,8.68,78.12,Digital Branch,Credit Card,Returning,3.9
+TX-50144,2025-02-28,10:04,PROD-1022,Beanie,Accessories,,Light Blue,2,16.86,0.0,33.72,Los Angeles Branch,Credit Card,New,4.8
+TX-50145,2025-02-28,09:43,PROD-1001,T-Shirt,Topwear,XL,Light Blue,1,40.98,0.0,40.98,Los Angeles Branch,Apple Pay,New,4.1
+TX-50146,2025-03-02,11:25,PROD-1013,Denim Jacket,Outerwear,M,Beige,1,146.99,0.0,146.99,Digital Branch,Credit Card,New,3.8
+TX-50147,2025-03-03,17:15,PROD-1012,Joggers,Bottomwear,XXL,Light Blue,1,53.6,0.0,53.6,New York Branch,Credit Card,New,4.3
+TX-50148,2025-03-03,17:02,PROD-1001,T-Shirt,Topwear,XXL,Beige,1,40.98,10.24,30.74,New York Branch,Apple Pay,New,4.6
+TX-50149,2025-03-03,09:26,PROD-1002,Casual Shirt,Topwear,S,Classic Matt,2,31.87,0.0,63.74,Digital Branch,Cash,Returning,3.8
+TX-50150,2025-03-03,17:36,PROD-1003,Formal Shirt,Topwear,XL,Beige,1,43.4,0.0,43.4,Digital Branch,Cash,New,4.0
+TX-50151,2025-03-03,13:59,PROD-1003,Formal Shirt,Topwear,L,Navy Blue,1,43.4,0.0,43.4,New York Branch,Credit Card,Returning,5.0
+TX-50152,2025-03-04,11:42,PROD-1015,Winter Coat,Outerwear,L,Navy Blue,1,139.31,0.0,139.31,Los Angeles Branch,Cash,Returning,4.5
+TX-50153,2025-03-04,13:15,PROD-1012,Joggers,Bottomwear,XL,Classic Matt,1,53.6,0.0,53.6,New York Branch,Apple Pay,New,4.2
+TX-50154,2025-03-04,14:08,PROD-1016,Windbreaker,Outerwear,XXL,Light Blue,1,136.49,0.0,136.49,Digital Branch,Apple Pay,Returning,4.3
+TX-50155,2025-03-05,18:19,PROD-1013,Denim Jacket,Outerwear,S,Navy Blue,1,146.99,0.0,146.99,Los Angeles Branch,Cash,Returning,3.7
+TX-50156,2025-03-05,13:59,PROD-1010,Shorts,Bottomwear,XXL,Classic Matt,1,72.37,0.0,72.37,Digital Branch,Credit Card,New,3.8
+TX-50157,2025-03-06,09:00,PROD-1017,Leggings,Activewear,M,White,1,46.08,0.0,46.08,Los Angeles Branch,Apple Pay,New,4.0
+TX-50158,2025-03-06,17:36,PROD-1017,Leggings,Activewear,XS,Olive Green,1,46.08,0.0,46.08,Digital Branch,Credit Card,Returning,4.4
+TX-50159,2025-03-07,09:34,PROD-1020,Track Jacket,Activewear,XS,Light Blue,2,55.84,0.0,111.68,Digital Branch,Credit Card,Returning,3.8
+TX-50160,2025-03-07,16:16,PROD-1016,Windbreaker,Outerwear,S,Beige,2,136.49,0.0,272.98,Digital Branch,PayPal,Returning,3.8
+TX-50161,2025-03-08,13:56,PROD-1020,Track Jacket,Activewear,XS,Light Blue,1,55.84,0.0,55.84,Digital Branch,Cash,New,3.6
+TX-50162,2025-03-08,11:23,PROD-1019,Running Shorts,Activewear,M,Beige,1,54.87,0.0,54.87,Digital Branch,Credit Card,Returning,4.4
+TX-50163,2025-03-08,10:28,PROD-1007,Jeans,Bottomwear,XL,Classic Matt,1,41.05,0.0,41.05,Digital Branch,PayPal,Returning,3.8
+TX-50164,2025-03-09,16:45,PROD-1007,Jeans,Bottomwear,XL,Black,1,41.05,10.26,30.79,Digital Branch,Cash,Returning,4.9
+TX-50165,2025-03-09,17:51,PROD-1012,Joggers,Bottomwear,S,Charcoal,1,53.6,10.72,42.88,Los Angeles Branch,PayPal,Returning,4.8
+TX-50166,2025-03-09,16:00,PROD-1019,Running Shorts,Activewear,XL,Classic Matt,1,54.87,13.72,41.15,Los Angeles Branch,Credit Card,Returning,3.6
+TX-50167,2025-03-09,21:35,PROD-1012,Joggers,Bottomwear,S,White,1,53.6,0.0,53.6,Los Angeles Branch,Credit Card,Returning,3.9
+TX-50168,2025-03-10,18:06,PROD-1022,Beanie,Accessories,,Olive Green,2,16.86,0.0,33.72,Los Angeles Branch,Apple Pay,Returning,4.5
+TX-50169,2025-03-10,10:16,PROD-1011,Skirts,Bottomwear,XXL,Burgundy,1,72.22,0.0,72.22,Digital Branch,Apple Pay,New,3.8
+TX-50170,2025-03-11,09:47,PROD-1012,Joggers,Bottomwear,L,Charcoal,1,53.6,0.0,53.6,Digital Branch,Cash,New,3.7
+TX-50171,2025-03-11,10:17,PROD-1003,Formal Shirt,Topwear,XS,Beige,1,43.4,4.34,39.06,Digital Branch,Apple Pay,Returning,4.9
+TX-50172,2025-03-11,17:13,PROD-1015,Winter Coat,Outerwear,XXL,Classic Matt,1,139.31,0.0,139.31,Los Angeles Branch,PayPal,New,4.4
+TX-50173,2025-03-11,13:13,PROD-1003,Formal Shirt,Topwear,XXL,Navy Blue,2,43.4,0.0,86.8,Digital Branch,PayPal,Returning,4.2
+TX-50174,2025-03-11,18:54,PROD-1015,Winter Coat,Outerwear,XS,Navy Blue,1,139.31,0.0,139.31,Digital Branch,Apple Pay,New,4.7
+TX-50175,2025-03-12,16:31,PROD-1014,Blazer,Outerwear,M,Light Blue,1,86.48,0.0,86.48,Los Angeles Branch,PayPal,New,4.7
+TX-50176,2025-03-12,21:03,PROD-1001,T-Shirt,Topwear,S,Light Blue,1,40.98,0.0,40.98,Digital Branch,Cash,Returning,3.8
+TX-50177,2025-03-12,18:27,PROD-1005,Hoodie,Topwear,M,White,2,35.54,17.77,53.31,Digital Branch,Apple Pay,Returning,3.6
+TX-50178,2025-03-13,12:02,PROD-1021,Leather Belt,Accessories,,Charcoal,1,24.97,0.0,24.97,Digital Branch,Cash,New,4.1
+TX-50179,2025-03-13,13:49,PROD-1006,Sweater,Topwear,L,Olive Green,1,30.46,0.0,30.46,Digital Branch,Cash,New,4.1
+TX-50180,2025-03-13,18:16,PROD-1004,Blouse,Topwear,XS,Black,2,47.29,0.0,94.58,New York Branch,PayPal,Returning,4.2
+TX-50181,2025-03-13,19:28,PROD-1015,Winter Coat,Outerwear,S,Navy Blue,1,139.31,0.0,139.31,New York Branch,PayPal,New,4.6
+TX-50182,2025-03-14,19:27,PROD-1023,Socks Pack,Accessories,,Black,1,14.35,0.0,14.35,Digital Branch,Apple Pay,New,4.5
+TX-50183,2025-03-14,08:07,PROD-1023,Socks Pack,Accessories,,Classic Matt,1,14.35,0.0,14.35,Digital Branch,Cash,Returning,5.0
+TX-50184,2025-03-14,19:57,PROD-1011,Skirts,Bottomwear,S,White,1,72.22,0.0,72.22,Digital Branch,Apple Pay,Returning,3.6
+TX-50185,2025-03-15,16:02,PROD-1022,Beanie,Accessories,,Light Blue,1,16.86,0.0,16.86,Digital Branch,PayPal,Returning,4.1
+TX-50186,2025-03-16,13:37,PROD-1010,Shorts,Bottomwear,M,Black,2,72.37,28.95,115.79,Los Angeles Branch,Cash,New,4.0
+TX-50187,2025-03-16,10:27,PROD-1006,Sweater,Topwear,L,Olive Green,1,30.46,0.0,30.46,Digital Branch,Credit Card,New,4.8
+TX-50188,2025-03-16,08:19,PROD-1021,Leather Belt,Accessories,,Navy Blue,1,24.97,0.0,24.97,Digital Branch,PayPal,New,3.9
+TX-50189,2025-03-16,20:55,PROD-1024,Baseball Cap,Accessories,,Black,2,14.71,0.0,29.42,Digital Branch,Cash,New,3.8
+TX-50190,2025-03-17,13:13,PROD-1012,Joggers,Bottomwear,XL,Beige,2,53.6,0.0,107.2,Digital Branch,Credit Card,Returning,4.2
+TX-50191,2025-03-17,11:42,PROD-1001,T-Shirt,Topwear,S,Black,3,40.98,0.0,122.94,Digital Branch,Cash,Returning,4.1
+TX-50192,2025-03-17,13:49,PROD-1009,Formal Trousers,Bottomwear,XL,Classic Matt,1,48.81,0.0,48.81,New York Branch,Credit Card,New,3.9
+TX-50193,2025-03-17,21:26,PROD-1020,Track Jacket,Activewear,M,Black,1,55.84,5.58,50.26,Los Angeles Branch,PayPal,New,3.9
+TX-50194,2025-03-17,19:09,PROD-1004,Blouse,Topwear,XS,Olive Green,1,47.29,0.0,47.29,New York Branch,Apple Pay,Returning,4.9
+TX-50195,2025-03-18,11:55,PROD-1022,Beanie,Accessories,,Beige,1,16.86,0.0,16.86,Digital Branch,Credit Card,Returning,4.2
+TX-50196,2025-03-18,20:51,PROD-1021,Leather Belt,Accessories,,Black,3,24.97,0.0,74.91,Los Angeles Branch,PayPal,Returning,4.8
+TX-50197,2025-03-18,14:01,PROD-1005,Hoodie,Topwear,XS,White,1,35.54,7.11,28.43,Los Angeles Branch,Cash,New,4.3
+TX-50198,2025-03-18,19:59,PROD-1013,Denim Jacket,Outerwear,S,Classic Matt,1,146.99,0.0,146.99,New York Branch,Cash,Returning,3.6
+TX-50199,2025-03-19,20:59,PROD-1024,Baseball Cap,Accessories,,Charcoal,2,14.71,0.0,29.42,Digital Branch,PayPal,Returning,5.0
+TX-50200,2025-03-20,20:42,PROD-1014,Blazer,Outerwear,XL,Charcoal,1,86.48,0.0,86.48,New York Branch,PayPal,Returning,4.8
+TX-50201,2025-03-20,19:51,PROD-1023,Socks Pack,Accessories,,Light Blue,2,14.35,2.87,25.83,Los Angeles Branch,Apple Pay,Returning,5.0
+TX-50202,2025-03-20,12:10,PROD-1001,T-Shirt,Topwear,XXL,Beige,1,40.98,4.1,36.88,New York Branch,Apple Pay,Returning,4.9
+TX-50203,2025-03-21,19:06,PROD-1009,Formal Trousers,Bottomwear,XXL,Classic Matt,1,48.81,12.2,36.61,Digital Branch,Credit Card,New,4.8
+TX-50204,2025-03-21,21:02,PROD-1003,Formal Shirt,Topwear,M,Burgundy,1,43.4,0.0,43.4,Digital Branch,PayPal,New,3.7
+TX-50205,2025-03-21,15:14,PROD-1002,Casual Shirt,Topwear,M,Navy Blue,1,31.87,0.0,31.87,Los Angeles Branch,Cash,Returning,4.2
+TX-50206,2025-03-22,21:58,PROD-1015,Winter Coat,Outerwear,XXL,Black,1,139.31,0.0,139.31,New York Branch,Credit Card,Returning,3.8
+TX-50207,2025-03-22,13:19,PROD-1017,Leggings,Activewear,L,Black,1,46.08,0.0,46.08,Digital Branch,Apple Pay,Returning,4.1
+TX-50208,2025-03-22,20:55,PROD-1017,Leggings,Activewear,L,Beige,1,46.08,9.22,36.86,Los Angeles Branch,PayPal,New,3.6
+TX-50209,2025-03-22,11:01,PROD-1001,T-Shirt,Topwear,XXL,Olive Green,1,40.98,0.0,40.98,New York Branch,Apple Pay,Returning,4.1
+TX-50210,2025-03-22,11:25,PROD-1024,Baseball Cap,Accessories,,Charcoal,2,14.71,0.0,29.42,Digital Branch,Credit Card,New,5.0
+TX-50211,2025-03-23,12:55,PROD-1006,Sweater,Topwear,XS,Light Blue,2,30.46,0.0,60.92,Digital Branch,PayPal,New,3.9
+TX-50212,2025-03-23,20:17,PROD-1014,Blazer,Outerwear,XL,Light Blue,1,86.48,0.0,86.48,New York Branch,Apple Pay,New,4.7
+TX-50213,2025-03-24,18:32,PROD-1010,Shorts,Bottomwear,S,Charcoal,1,72.37,0.0,72.37,Los Angeles Branch,PayPal,Returning,4.2
+TX-50214,2025-03-24,18:53,PROD-1006,Sweater,Topwear,XL,Black,1,30.46,0.0,30.46,Digital Branch,PayPal,New,4.1
+TX-50215,2025-03-24,13:01,PROD-1009,Formal Trousers,Bottomwear,XL,Beige,1,48.81,0.0,48.81,New York Branch,Cash,Returning,4.9
+TX-50216,2025-03-25,12:11,PROD-1004,Blouse,Topwear,S,Classic Matt,1,47.29,0.0,47.29,Digital Branch,Cash,Returning,5.0
+TX-50217,2025-03-25,12:02,PROD-1004,Blouse,Topwear,XS,Beige,1,47.29,0.0,47.29,New York Branch,PayPal,Returning,4.3
+TX-50218,2025-03-26,17:27,PROD-1014,Blazer,Outerwear,XXL,Charcoal,1,86.48,0.0,86.48,Digital Branch,Apple Pay,Returning,4.6
+TX-50219,2025-03-27,19:50,PROD-1020,Track Jacket,Activewear,S,White,2,55.84,11.17,100.51,Los Angeles Branch,Cash,New,3.7
+TX-50220,2025-03-28,14:38,PROD-1016,Windbreaker,Outerwear,XS,Black,1,136.49,0.0,136.49,Digital Branch,Apple Pay,Returning,3.9
+TX-50221,2025-03-28,09:24,PROD-1002,Casual Shirt,Topwear,XL,Burgundy,1,31.87,0.0,31.87,Digital Branch,Apple Pay,New,5.0
+TX-50222,2025-03-28,17:12,PROD-1001,T-Shirt,Topwear,M,Light Blue,1,40.98,0.0,40.98,Digital Branch,Cash,New,4.4
+TX-50223,2025-03-28,08:45,PROD-1003,Formal Shirt,Topwear,XXL,Light Blue,1,43.4,0.0,43.4,Los Angeles Branch,Apple Pay,Returning,4.3
+TX-50224,2025-03-29,08:33,PROD-1001,T-Shirt,Topwear,XXL,Black,1,40.98,0.0,40.98,Digital Branch,Cash,Returning,4.6
+TX-50225,2025-03-31,20:34,PROD-1001,T-Shirt,Topwear,L,Burgundy,1,40.98,0.0,40.98,Digital Branch,Cash,New,3.6
+TX-50226,2025-03-31,19:47,PROD-1016,Windbreaker,Outerwear,XXL,Light Blue,1,136.49,0.0,136.49,Digital Branch,Cash,Returning,4.4
+TX-50227,2025-03-31,18:12,PROD-1023,Socks Pack,Accessories,,Light Blue,1,14.35,0.0,14.35,Los Angeles Branch,PayPal,Returning,4.3
+TX-50228,2025-03-31,14:04,PROD-1013,Denim Jacket,Outerwear,XXL,Charcoal,1,146.99,36.75,110.24,Digital Branch,Cash,Returning,4.8
+TX-50229,2025-03-31,13:39,PROD-1020,Track Jacket,Activewear,XL,Black,1,55.84,0.0,55.84,Digital Branch,Apple Pay,New,3.7
+TX-50230,2025-03-31,18:54,PROD-1021,Leather Belt,Accessories,,Beige,1,24.97,0.0,24.97,Los Angeles Branch,PayPal,New,4.9
+TX-50231,2025-03-31,19:57,PROD-1009,Formal Trousers,Bottomwear,L,Burgundy,1,48.81,0.0,48.81,Digital Branch,Credit Card,New,3.6
+TX-50232,2025-03-31,16:19,PROD-1014,Blazer,Outerwear,XS,Navy Blue,2,86.48,0.0,172.96,Digital Branch,PayPal,Returning,3.8
+TX-50233,2025-04-01,14:20,PROD-1023,Socks Pack,Accessories,,Navy Blue,2,14.35,5.74,22.96,Los Angeles Branch,Cash,Returning,4.4
+TX-50234,2025-04-01,19:18,PROD-1011,Skirts,Bottomwear,XS,Black,1,72.22,0.0,72.22,New York Branch,PayPal,Returning,4.5
+TX-50235,2025-04-01,10:12,PROD-1014,Blazer,Outerwear,S,Beige,2,86.48,0.0,172.96,Los Angeles Branch,Cash,New,3.9
+TX-50236,2025-04-02,18:24,PROD-1019,Running Shorts,Activewear,XXL,Navy Blue,1,54.87,0.0,54.87,Digital Branch,PayPal,Returning,3.7
+TX-50237,2025-04-05,19:57,PROD-1015,Winter Coat,Outerwear,S,White,1,139.31,0.0,139.31,Digital Branch,PayPal,Returning,4.8
+TX-50238,2025-04-06,17:36,PROD-1009,Formal Trousers,Bottomwear,L,Charcoal,1,48.81,12.2,36.61,New York Branch,Apple Pay,Returning,3.9
+TX-50239,2025-04-07,14:35,PROD-1023,Socks Pack,Accessories,,Classic Matt,1,14.35,0.0,14.35,Digital Branch,Credit Card,New,4.4
+TX-50240,2025-04-07,08:19,PROD-1001,T-Shirt,Topwear,L,Classic Matt,1,40.98,0.0,40.98,Digital Branch,PayPal,New,4.4
+TX-50241,2025-04-08,11:27,PROD-1004,Blouse,Topwear,XS,Beige,1,47.29,0.0,47.29,Digital Branch,Credit Card,Returning,4.1
+TX-50242,2025-04-08,17:38,PROD-1023,Socks Pack,Accessories,,Olive Green,1,14.35,0.0,14.35,Digital Branch,Cash,Returning,4.4
+TX-50243,2025-04-09,13:29,PROD-1015,Winter Coat,Outerwear,S,Black,1,139.31,0.0,139.31,Los Angeles Branch,PayPal,New,4.3
+TX-50244,2025-04-09,15:43,PROD-1011,Skirts,Bottomwear,XXL,White,1,72.22,0.0,72.22,New York Branch,PayPal,New,4.9
+TX-50245,2025-04-10,16:30,PROD-1001,T-Shirt,Topwear,XS,White,1,40.98,0.0,40.98,New York Branch,Cash,Returning,3.8
+TX-50246,2025-04-10,20:47,PROD-1011,Skirts,Bottomwear,L,Beige,1,72.22,0.0,72.22,New York Branch,Apple Pay,Returning,4.6
+TX-50247,2025-04-10,18:05,PROD-1010,Shorts,Bottomwear,S,Beige,2,72.37,14.47,130.27,Digital Branch,Cash,New,3.9
+TX-50248,2025-04-12,16:42,PROD-1003,Formal Shirt,Topwear,XS,Classic Matt,1,43.4,0.0,43.4,Digital Branch,Credit Card,New,4.1
+TX-50249,2025-04-12,17:21,PROD-1008,Chinos,Bottomwear,S,Burgundy,1,65.99,0.0,65.99,Digital Branch,PayPal,New,4.5
+TX-50250,2025-04-12,21:48,PROD-1011,Skirts,Bottomwear,XL,Classic Matt,1,72.22,0.0,72.22,New York Branch,Cash,Returning,3.9
+TX-50251,2025-04-12,18:19,PROD-1021,Leather Belt,Accessories,,Beige,2,24.97,9.99,39.95,Digital Branch,Credit Card,Returning,4.0
+TX-50252,2025-04-13,20:12,PROD-1003,Formal Shirt,Topwear,L,Black,1,43.4,4.34,39.06,Digital Branch,PayPal,Returning,4.6
+TX-50253,2025-04-13,08:02,PROD-1006,Sweater,Topwear,XS,Olive Green,1,30.46,0.0,30.46,Los Angeles Branch,Apple Pay,New,3.6
+TX-50254,2025-04-13,15:39,PROD-1002,Casual Shirt,Topwear,XS,Classic Matt,1,31.87,0.0,31.87,New York Branch,Apple Pay,New,4.2
+TX-50255,2025-04-14,20:04,PROD-1005,Hoodie,Topwear,XXL,Olive Green,1,35.54,0.0,35.54,Los Angeles Branch,Credit Card,New,5.0
+TX-50256,2025-04-14,14:56,PROD-1015,Winter Coat,Outerwear,L,Classic Matt,1,139.31,0.0,139.31,Digital Branch,PayPal,Returning,5.0
+TX-50257,2025-04-14,17:12,PROD-1012,Joggers,Bottomwear,M,Burgundy,1,53.6,0.0,53.6,New York Branch,Cash,New,3.6
+TX-50258,2025-04-14,19:24,PROD-1010,Shorts,Bottomwear,L,Beige,1,72.37,0.0,72.37,Digital Branch,Credit Card,Returning,3.8
+TX-50259,2025-04-15,14:15,PROD-1011,Skirts,Bottomwear,L,White,1,72.22,18.05,54.17,New York Branch,Credit Card,New,3.9
+TX-50260,2025-04-16,18:44,PROD-1014,Blazer,Outerwear,XL,Burgundy,2,86.48,43.24,129.72,Digital Branch,Cash,New,4.9
+TX-50261,2025-04-16,20:55,PROD-1007,Jeans,Bottomwear,XL,Black,1,41.05,0.0,41.05,New York Branch,Apple Pay,Returning,4.8
+TX-50262,2025-04-16,09:49,PROD-1006,Sweater,Topwear,XS,Charcoal,1,30.46,6.09,24.37,Digital Branch,Cash,Returning,4.8
+TX-50263,2025-04-17,11:11,PROD-1006,Sweater,Topwear,L,Burgundy,1,30.46,0.0,30.46,New York Branch,Credit Card,New,4.1
+TX-50264,2025-04-17,19:33,PROD-1015,Winter Coat,Outerwear,L,Charcoal,1,139.31,13.93,125.38,Los Angeles Branch,Credit Card,New,3.7
+TX-50265,2025-04-17,08:35,PROD-1017,Leggings,Activewear,L,Black,1,46.08,0.0,46.08,Digital Branch,Cash,New,4.8
+TX-50266,2025-04-18,21:07,PROD-1023,Socks Pack,Accessories,,Olive Green,1,14.35,0.0,14.35,Los Angeles Branch,Cash,New,4.6
+TX-50267,2025-04-18,10:51,PROD-1020,Track Jacket,Activewear,M,Light Blue,1,55.84,0.0,55.84,Los Angeles Branch,Cash,New,4.4
+TX-50268,2025-04-20,18:33,PROD-1013,Denim Jacket,Outerwear,XXL,Light Blue,1,146.99,0.0,146.99,Digital Branch,Cash,New,5.0
+TX-50269,2025-04-20,17:20,PROD-1008,Chinos,Bottomwear,XXL,Beige,1,65.99,0.0,65.99,Digital Branch,PayPal,Returning,4.5
+TX-50270,2025-04-20,15:39,PROD-1011,Skirts,Bottomwear,XXL,Black,1,72.22,0.0,72.22,New York Branch,Credit Card,New,3.5
+TX-50271,2025-04-20,19:57,PROD-1002,Casual Shirt,Topwear,M,Navy Blue,1,31.87,0.0,31.87,Digital Branch,PayPal,Returning,4.7
+TX-50272,2025-04-22,14:53,PROD-1005,Hoodie,Topwear,S,White,1,35.54,0.0,35.54,Digital Branch,Apple Pay,Returning,3.9
+TX-50273,2025-04-22,16:28,PROD-1002,Casual Shirt,Topwear,XS,Light Blue,2,31.87,15.94,47.8,Digital Branch,PayPal,New,4.5
+TX-50274,2025-04-23,10:47,PROD-1010,Shorts,Bottomwear,XXL,Navy Blue,2,72.37,0.0,144.74,New York Branch,Credit Card,Returning,4.9
+TX-50275,2025-04-24,15:28,PROD-1020,Track Jacket,Activewear,XXL,Black,1,55.84,0.0,55.84,Los Angeles Branch,Cash,Returning,3.7
+TX-50276,2025-04-24,20:15,PROD-1022,Beanie,Accessories,,Light Blue,1,16.86,0.0,16.86,Los Angeles Branch,Apple Pay,Returning,3.7
+TX-50277,2025-04-24,18:17,PROD-1012,Joggers,Bottomwear,XXL,Classic Matt,1,53.6,0.0,53.6,Los Angeles Branch,Apple Pay,New,3.7
+TX-50278,2025-04-25,20:33,PROD-1005,Hoodie,Topwear,M,Charcoal,1,35.54,0.0,35.54,Los Angeles Branch,Apple Pay,Returning,4.3
+TX-50279,2025-04-25,18:15,PROD-1016,Windbreaker,Outerwear,M,Charcoal,1,136.49,0.0,136.49,Los Angeles Branch,PayPal,Returning,3.9
+TX-50280,2025-04-25,15:04,PROD-1004,Blouse,Topwear,XL,Olive Green,1,47.29,0.0,47.29,New York Branch,Cash,Returning,4.4
+TX-50281,2025-04-25,12:15,PROD-1017,Leggings,Activewear,M,Burgundy,1,46.08,0.0,46.08,Digital Branch,Credit Card,Returning,4.6
+TX-50282,2025-04-26,13:20,PROD-1023,Socks Pack,Accessories,,Burgundy,3,14.35,0.0,43.05,New York Branch,PayPal,New,3.8
+TX-50283,2025-04-26,16:05,PROD-1022,Beanie,Accessories,,Burgundy,3,16.86,0.0,50.58,Los Angeles Branch,Credit Card,Returning,4.5
+TX-50284,2025-04-26,10:14,PROD-1010,Shorts,Bottomwear,XXL,Charcoal,1,72.37,0.0,72.37,Los Angeles Branch,Cash,New,3.9
+TX-50285,2025-04-27,19:09,PROD-1016,Windbreaker,Outerwear,M,Olive Green,1,136.49,27.3,109.19,Los Angeles Branch,Cash,Returning,4.2
+TX-50286,2025-04-27,11:04,PROD-1011,Skirts,Bottomwear,XXL,Olive Green,1,72.22,0.0,72.22,Digital Branch,Apple Pay,Returning,4.9
+TX-50287,2025-04-27,14:21,PROD-1014,Blazer,Outerwear,L,Olive Green,1,86.48,0.0,86.48,Los Angeles Branch,Cash,New,4.8
+TX-50288,2025-04-28,15:26,PROD-1024,Baseball Cap,Accessories,,Olive Green,1,14.71,0.0,14.71,Digital Branch,PayPal,Returning,3.6
+TX-50289,2025-04-29,11:53,PROD-1018,Sports Bra,Activewear,S,Burgundy,1,41.35,0.0,41.35,New York Branch,Cash,Returning,4.1
+TX-50290,2025-04-29,14:57,PROD-1003,Formal Shirt,Topwear,M,Charcoal,1,43.4,0.0,43.4,Los Angeles Branch,Cash,Returning,3.9
+TX-50291,2025-04-30,17:44,PROD-1003,Formal Shirt,Topwear,XXL,Black,1,43.4,0.0,43.4,Digital Branch,Credit Card,New,3.5
+TX-50292,2025-04-30,21:56,PROD-1009,Formal Trousers,Bottomwear,L,Classic Matt,1,48.81,0.0,48.81,New York Branch,Apple Pay,Returning,4.7
+TX-50293,2025-05-01,17:24,PROD-1010,Shorts,Bottomwear,S,Classic Matt,2,72.37,0.0,144.74,Digital Branch,Credit Card,New,4.5
+TX-50294,2025-05-01,08:22,PROD-1006,Sweater,Topwear,XXL,White,3,30.46,0.0,91.38,Digital Branch,Credit Card,Returning,3.9
+TX-50295,2025-05-01,20:24,PROD-1014,Blazer,Outerwear,XXL,Burgundy,1,86.48,0.0,86.48,Digital Branch,Cash,Returning,4.6
+TX-50296,2025-05-01,21:26,PROD-1018,Sports Bra,Activewear,L,Burgundy,1,41.35,0.0,41.35,New York Branch,Cash,Returning,4.3
+TX-50297,2025-05-01,19:47,PROD-1022,Beanie,Accessories,,Charcoal,3,16.86,0.0,50.58,Digital Branch,PayPal,New,4.1
+TX-50298,2025-05-01,20:38,PROD-1018,Sports Bra,Activewear,L,Navy Blue,1,41.35,0.0,41.35,Digital Branch,PayPal,Returning,3.5
+TX-50299,2025-05-02,11:31,PROD-1016,Windbreaker,Outerwear,M,Black,1,136.49,0.0,136.49,New York Branch,Credit Card,New,3.6
+TX-50300,2025-05-02,12:27,PROD-1020,Track Jacket,Activewear,M,White,1,55.84,0.0,55.84,Digital Branch,PayPal,Returning,4.8
+TX-50301,2025-05-02,08:24,PROD-1006,Sweater,Topwear,L,Burgundy,1,30.46,0.0,30.46,Digital Branch,PayPal,New,4.9
+TX-50302,2025-05-02,18:43,PROD-1006,Sweater,Topwear,L,Navy Blue,1,30.46,0.0,30.46,Los Angeles Branch,Cash,Returning,4.3
+TX-50303,2025-05-02,14:46,PROD-1015,Winter Coat,Outerwear,XS,Burgundy,2,139.31,0.0,278.62,Los Angeles Branch,Apple Pay,New,4.8
+TX-50304,2025-05-02,21:29,PROD-1014,Blazer,Outerwear,XS,Beige,2,86.48,34.59,138.37,Digital Branch,Credit Card,Returning,4.4
+TX-50305,2025-05-02,10:39,PROD-1023,Socks Pack,Accessories,,Light Blue,1,14.35,0.0,14.35,Los Angeles Branch,Credit Card,Returning,3.7
+TX-50306,2025-05-03,08:58,PROD-1016,Windbreaker,Outerwear,XS,Burgundy,1,136.49,0.0,136.49,Digital Branch,Credit Card,Returning,3.7
+TX-50307,2025-05-03,17:36,PROD-1010,Shorts,Bottomwear,S,White,1,72.37,14.47,57.9,Digital Branch,PayPal,Returning,4.0
+TX-50308,2025-05-03,08:05,PROD-1005,Hoodie,Topwear,XXL,Beige,1,35.54,0.0,35.54,Digital Branch,Apple Pay,Returning,4.8
+TX-50309,2025-05-03,14:08,PROD-1002,Casual Shirt,Topwear,XS,Classic Matt,3,31.87,23.9,71.71,Digital Branch,Apple Pay,Returning,4.7
+TX-50310,2025-05-04,15:11,PROD-1024,Baseball Cap,Accessories,,Classic Matt,1,14.71,0.0,14.71,New York Branch,Apple Pay,Returning,4.8
+TX-50311,2025-05-04,12:24,PROD-1007,Jeans,Bottomwear,M,Light Blue,1,41.05,0.0,41.05,Digital Branch,Credit Card,New,4.8
+TX-50312,2025-05-04,11:29,PROD-1009,Formal Trousers,Bottomwear,S,Classic Matt,1,48.81,0.0,48.81,Los Angeles Branch,PayPal,Returning,3.8
+TX-50313,2025-05-04,13:48,PROD-1002,Casual Shirt,Topwear,XXL,Burgundy,1,31.87,3.19,28.68,Digital Branch,Apple Pay,New,3.9
+TX-50314,2025-05-05,14:17,PROD-1020,Track Jacket,Activewear,M,Navy Blue,1,55.84,0.0,55.84,Digital Branch,Apple Pay,Returning,3.7
+TX-50315,2025-05-05,21:26,PROD-1002,Casual Shirt,Topwear,S,White,1,31.87,0.0,31.87,New York Branch,Cash,Returning,4.7
+TX-50316,2025-05-05,21:05,PROD-1015,Winter Coat,Outerwear,S,Light Blue,1,139.31,0.0,139.31,New York Branch,Credit Card,New,4.8
+TX-50317,2025-05-05,08:47,PROD-1005,Hoodie,Topwear,XS,Classic Matt,2,35.54,0.0,71.08,New York Branch,PayPal,New,4.1
+TX-50318,2025-05-06,08:22,PROD-1006,Sweater,Topwear,L,Beige,1,30.46,0.0,30.46,New York Branch,Apple Pay,Returning,4.4
+TX-50319,2025-05-06,18:04,PROD-1005,Hoodie,Topwear,L,Light Blue,2,35.54,14.22,56.86,Digital Branch,Cash,Returning,3.7
+TX-50320,2025-05-06,18:02,PROD-1008,Chinos,Bottomwear,XXL,Classic Matt,1,65.99,16.5,49.49,Digital Branch,Apple Pay,New,4.9
+TX-50321,2025-05-07,08:15,PROD-1022,Beanie,Accessories,,Burgundy,1,16.86,0.0,16.86,Los Angeles Branch,Cash,New,4.8
+TX-50322,2025-05-07,21:01,PROD-1021,Leather Belt,Accessories,,Charcoal,2,24.97,0.0,49.94,New York Branch,Apple Pay,Returning,5.0
+TX-50323,2025-05-07,10:15,PROD-1016,Windbreaker,Outerwear,M,White,1,136.49,0.0,136.49,Digital Branch,Cash,New,4.7
+TX-50324,2025-05-07,15:42,PROD-1004,Blouse,Topwear,S,Beige,3,47.29,0.0,141.87,Los Angeles Branch,PayPal,Returning,4.8
+TX-50325,2025-05-07,17:13,PROD-1008,Chinos,Bottomwear,L,Olive Green,1,65.99,0.0,65.99,New York Branch,Credit Card,Returning,3.5
+TX-50326,2025-05-08,19:16,PROD-1009,Formal Trousers,Bottomwear,XXL,Navy Blue,1,48.81,0.0,48.81,Digital Branch,PayPal,New,4.6
+TX-50327,2025-05-08,13:10,PROD-1022,Beanie,Accessories,,White,1,16.86,0.0,16.86,Digital Branch,PayPal,Returning,4.0
+TX-50328,2025-05-08,17:47,PROD-1003,Formal Shirt,Topwear,XL,Beige,1,43.4,0.0,43.4,Digital Branch,Credit Card,Returning,4.9
+TX-50329,2025-05-09,09:49,PROD-1007,Jeans,Bottomwear,S,Beige,2,41.05,0.0,82.1,Los Angeles Branch,PayPal,Returning,4.7
+TX-50330,2025-05-09,10:19,PROD-1013,Denim Jacket,Outerwear,XS,Black,2,146.99,0.0,293.98,Digital Branch,Cash,New,4.8
+TX-50331,2025-05-10,17:01,PROD-1002,Casual Shirt,Topwear,M,White,1,31.87,0.0,31.87,Digital Branch,PayPal,Returning,4.7
+TX-50332,2025-05-10,12:36,PROD-1010,Shorts,Bottomwear,XXL,Beige,2,72.37,0.0,144.74,Los Angeles Branch,Cash,Returning,3.9
+TX-50333,2025-05-10,14:25,PROD-1016,Windbreaker,Outerwear,XS,White,1,136.49,34.12,102.37,Digital Branch,PayPal,New,4.7
+TX-50334,2025-05-11,11:04,PROD-1012,Joggers,Bottomwear,XXL,Navy Blue,2,53.6,10.72,96.48,Digital Branch,Cash,New,3.7
+TX-50335,2025-05-11,19:53,PROD-1015,Winter Coat,Outerwear,XXL,Charcoal,1,139.31,0.0,139.31,Los Angeles Branch,PayPal,New,4.8
+TX-50336,2025-05-11,11:06,PROD-1018,Sports Bra,Activewear,XL,Black,2,41.35,0.0,82.7,Digital Branch,Credit Card,Returning,4.8
+TX-50337,2025-05-11,20:19,PROD-1003,Formal Shirt,Topwear,M,Navy Blue,3,43.4,0.0,130.2,Digital Branch,Apple Pay,New,3.8
+TX-50338,2025-05-12,18:38,PROD-1016,Windbreaker,Outerwear,XXL,Charcoal,1,136.49,0.0,136.49,Digital Branch,Credit Card,New,4.7
+TX-50339,2025-05-13,09:50,PROD-1011,Skirts,Bottomwear,XL,Charcoal,1,72.22,0.0,72.22,Digital Branch,PayPal,New,4.2
+TX-50340,2025-05-14,20:02,PROD-1006,Sweater,Topwear,L,Light Blue,3,30.46,0.0,91.38,New York Branch,Credit Card,New,4.0
+TX-50341,2025-05-14,16:27,PROD-1006,Sweater,Topwear,XS,Charcoal,1,30.46,0.0,30.46,Los Angeles Branch,Cash,Returning,4.7
+TX-50342,2025-05-15,13:04,PROD-1024,Baseball Cap,Accessories,,Navy Blue,1,14.71,0.0,14.71,New York Branch,PayPal,New,3.8
+TX-50343,2025-05-15,18:21,PROD-1004,Blouse,Topwear,XXL,Black,1,47.29,0.0,47.29,Digital Branch,Apple Pay,Returning,3.5
+TX-50344,2025-05-15,21:26,PROD-1015,Winter Coat,Outerwear,M,Beige,1,139.31,0.0,139.31,Digital Branch,PayPal,Returning,3.8
+TX-50345,2025-05-15,15:06,PROD-1008,Chinos,Bottomwear,S,Beige,1,65.99,0.0,65.99,Digital Branch,Credit Card,New,4.0
+TX-50346,2025-05-16,13:40,PROD-1007,Jeans,Bottomwear,XXL,Classic Matt,1,41.05,0.0,41.05,Digital Branch,Credit Card,New,4.8
+TX-50347,2025-05-16,21:29,PROD-1022,Beanie,Accessories,,White,1,16.86,0.0,16.86,Digital Branch,PayPal,New,5.0
+TX-50348,2025-05-16,10:27,PROD-1003,Formal Shirt,Topwear,L,Light Blue,1,43.4,0.0,43.4,Los Angeles Branch,PayPal,Returning,3.9
+TX-50349,2025-05-17,19:33,PROD-1010,Shorts,Bottomwear,M,Navy Blue,1,72.37,0.0,72.37,New York Branch,Credit Card,New,4.5
+TX-50350,2025-05-17,12:39,PROD-1017,Leggings,Activewear,XXL,Black,1,46.08,0.0,46.08,New York Branch,Credit Card,New,4.1
+TX-50351,2025-05-17,16:49,PROD-1017,Leggings,Activewear,M,Burgundy,1,46.08,0.0,46.08,Digital Branch,Cash,Returning,5.0
+TX-50352,2025-05-18,15:27,PROD-1021,Leather Belt,Accessories,,Burgundy,1,24.97,0.0,24.97,Digital Branch,Cash,Returning,4.3
+TX-50353,2025-05-18,19:37,PROD-1024,Baseball Cap,Accessories,,White,1,14.71,0.0,14.71,Digital Branch,Cash,Returning,4.9
+TX-50354,2025-05-18,13:54,PROD-1021,Leather Belt,Accessories,,Burgundy,2,24.97,12.48,37.46,Los Angeles Branch,Cash,Returning,3.7
+TX-50355,2025-05-18,21:59,PROD-1002,Casual Shirt,Topwear,L,Olive Green,1,31.87,3.19,28.68,Digital Branch,PayPal,Returning,5.0
+TX-50356,2025-05-18,12:56,PROD-1020,Track Jacket,Activewear,M,Black,2,55.84,0.0,111.68,Digital Branch,Apple Pay,Returning,3.8
+TX-50357,2025-05-20,11:48,PROD-1015,Winter Coat,Outerwear,S,Beige,1,139.31,0.0,139.31,Digital Branch,PayPal,Returning,4.9
+TX-50358,2025-05-20,17:39,PROD-1005,Hoodie,Topwear,M,Black,2,35.54,0.0,71.08,New York Branch,Credit Card,Returning,3.9
+TX-50359,2025-05-21,14:21,PROD-1010,Shorts,Bottomwear,XL,White,1,72.37,0.0,72.37,Digital Branch,Apple Pay,Returning,3.7
+TX-50360,2025-05-22,15:54,PROD-1021,Leather Belt,Accessories,,Olive Green,2,24.97,0.0,49.94,Los Angeles Branch,PayPal,New,4.2
+TX-50361,2025-05-22,10:31,PROD-1008,Chinos,Bottomwear,L,Classic Matt,2,65.99,0.0,131.98,Los Angeles Branch,PayPal,Returning,4.6
+TX-50362,2025-05-23,13:51,PROD-1002,Casual Shirt,Topwear,S,Light Blue,1,31.87,0.0,31.87,New York Branch,Credit Card,Returning,4.0
+TX-50363,2025-05-23,13:17,PROD-1021,Leather Belt,Accessories,,Olive Green,1,24.97,0.0,24.97,Digital Branch,Apple Pay,Returning,4.4
+TX-50364,2025-05-23,17:44,PROD-1018,Sports Bra,Activewear,S,Charcoal,1,41.35,0.0,41.35,Digital Branch,Apple Pay,Returning,4.3
+TX-50365,2025-05-23,12:35,PROD-1023,Socks Pack,Accessories,,Charcoal,2,14.35,0.0,28.7,Digital Branch,Apple Pay,Returning,4.1
+TX-50366,2025-05-23,16:12,PROD-1005,Hoodie,Topwear,L,Olive Green,2,35.54,0.0,71.08,Digital Branch,Credit Card,Returning,4.4
+TX-50367,2025-05-25,11:46,PROD-1001,T-Shirt,Topwear,M,Light Blue,1,40.98,0.0,40.98,Digital Branch,Credit Card,New,3.9
+TX-50368,2025-05-25,15:35,PROD-1012,Joggers,Bottomwear,L,Burgundy,1,53.6,0.0,53.6,Digital Branch,Cash,Returning,4.6
+TX-50369,2025-05-25,11:44,PROD-1006,Sweater,Topwear,XS,Light Blue,3,30.46,9.14,82.24,Digital Branch,Apple Pay,Returning,3.5
+TX-50370,2025-05-26,18:45,PROD-1009,Formal Trousers,Bottomwear,XS,Classic Matt,1,48.81,12.2,36.61,New York Branch,Credit Card,Returning,4.9
+TX-50371,2025-05-26,15:50,PROD-1017,Leggings,Activewear,XS,Olive Green,1,46.08,0.0,46.08,Los Angeles Branch,PayPal,Returning,4.3
+TX-50372,2025-05-26,09:18,PROD-1007,Jeans,Bottomwear,M,Burgundy,1,41.05,0.0,41.05,Digital Branch,Credit Card,New,4.6
+TX-50373,2025-05-26,14:44,PROD-1011,Skirts,Bottomwear,XS,Black,1,72.22,14.44,57.78,Los Angeles Branch,Credit Card,Returning,4.6
+TX-50374,2025-05-26,12:42,PROD-1007,Jeans,Bottomwear,XS,Charcoal,1,41.05,0.0,41.05,Digital Branch,Cash,Returning,4.5
+TX-50375,2025-05-27,13:30,PROD-1008,Chinos,Bottomwear,S,Olive Green,1,65.99,0.0,65.99,New York Branch,Credit Card,Returning,4.0
+TX-50376,2025-05-27,16:22,PROD-1009,Formal Trousers,Bottomwear,M,Light Blue,1,48.81,0.0,48.81,Los Angeles Branch,PayPal,New,3.6
+TX-50377,2025-05-27,19:35,PROD-1023,Socks Pack,Accessories,,Beige,1,14.35,1.44,12.91,Digital Branch,PayPal,Returning,4.5
+TX-50378,2025-05-28,13:44,PROD-1011,Skirts,Bottomwear,XXL,Charcoal,1,72.22,0.0,72.22,New York Branch,Credit Card,Returning,4.0
+TX-50379,2025-05-28,12:19,PROD-1008,Chinos,Bottomwear,XS,Charcoal,1,65.99,0.0,65.99,Digital Branch,Credit Card,New,4.0
+TX-50380,2025-05-28,11:07,PROD-1022,Beanie,Accessories,,Burgundy,2,16.86,0.0,33.72,Digital Branch,Credit Card,New,4.8
+TX-50381,2025-05-28,11:20,PROD-1014,Blazer,Outerwear,L,Navy Blue,2,86.48,0.0,172.96,Digital Branch,Credit Card,Returning,4.6
+TX-50382,2025-05-29,19:34,PROD-1019,Running Shorts,Activewear,XL,Navy Blue,1,54.87,0.0,54.87,Los Angeles Branch,Credit Card,Returning,4.0
+TX-50383,2025-05-29,19:11,PROD-1008,Chinos,Bottomwear,XL,Olive Green,1,65.99,0.0,65.99,Los Angeles Branch,PayPal,New,4.0
+TX-50384,2025-05-29,11:47,PROD-1002,Casual Shirt,Topwear,M,Black,1,31.87,6.37,25.5,Los Angeles Branch,Cash,Returning,4.1
+TX-50385,2025-05-30,12:46,PROD-1010,Shorts,Bottomwear,XL,Charcoal,2,72.37,0.0,144.74,Digital Branch,PayPal,Returning,4.1
+TX-50386,2025-05-30,20:33,PROD-1017,Leggings,Activewear,XL,White,1,46.08,0.0,46.08,Digital Branch,PayPal,Returning,3.9
+TX-50387,2025-05-31,12:06,PROD-1015,Winter Coat,Outerwear,L,White,1,139.31,0.0,139.31,Digital Branch,Cash,Returning,3.7
+TX-50388,2025-05-31,11:18,PROD-1010,Shorts,Bottomwear,XS,Navy Blue,1,72.37,0.0,72.37,Los Angeles Branch,Apple Pay,New,4.1
+TX-50389,2025-05-31,13:11,PROD-1007,Jeans,Bottomwear,L,Light Blue,2,41.05,0.0,82.1,Digital Branch,Credit Card,Returning,4.9
+TX-50390,2025-06-01,08:45,PROD-1012,Joggers,Bottomwear,S,Classic Matt,2,53.6,0.0,107.2,Digital Branch,Apple Pay,Returning,4.5
+TX-50391,2025-06-01,10:17,PROD-1019,Running Shorts,Activewear,XL,Black,1,54.87,5.49,49.38,Digital Branch,Cash,New,4.9
+TX-50392,2025-06-02,08:35,PROD-1021,Leather Belt,Accessories,,Light Blue,1,24.97,0.0,24.97,New York Branch,Credit Card,Returning,4.4
+TX-50393,2025-06-02,19:08,PROD-1007,Jeans,Bottomwear,XS,Olive Green,1,41.05,0.0,41.05,Digital Branch,PayPal,Returning,4.0
+TX-50394,2025-06-03,21:48,PROD-1023,Socks Pack,Accessories,,Burgundy,2,14.35,0.0,28.7,Los Angeles Branch,Cash,New,4.3
+TX-50395,2025-06-04,09:55,PROD-1009,Formal Trousers,Bottomwear,S,Beige,1,48.81,0.0,48.81,Digital Branch,Apple Pay,Returning,3.5
+TX-50396,2025-06-04,17:18,PROD-1006,Sweater,Topwear,XS,Charcoal,1,30.46,0.0,30.46,Los Angeles Branch,PayPal,New,3.9
+TX-50397,2025-06-04,15:28,PROD-1001,T-Shirt,Topwear,S,Light Blue,1,40.98,0.0,40.98,Los Angeles Branch,PayPal,Returning,4.1
+TX-50398,2025-06-04,10:03,PROD-1007,Jeans,Bottomwear,M,Light Blue,1,41.05,0.0,41.05,Digital Branch,PayPal,Returning,4.4
+TX-50399,2025-06-05,21:30,PROD-1010,Shorts,Bottomwear,L,Charcoal,1,72.37,0.0,72.37,New York Branch,PayPal,New,4.5
+TX-50400,2025-06-05,21:04,PROD-1001,T-Shirt,Topwear,M,Burgundy,2,40.98,0.0,81.96,Los Angeles Branch,Cash,New,4.2
+TX-50401,2025-06-05,15:04,PROD-1024,Baseball Cap,Accessories,,Classic Matt,1,14.71,0.0,14.71,Digital Branch,PayPal,Returning,4.2
+TX-50402,2025-06-06,18:43,PROD-1015,Winter Coat,Outerwear,M,Classic Matt,1,139.31,0.0,139.31,Digital Branch,Credit Card,New,3.8
+TX-50403,2025-06-07,10:09,PROD-1010,Shorts,Bottomwear,XL,Light Blue,1,72.37,18.09,54.28,Los Angeles Branch,Apple Pay,New,4.2
+TX-50404,2025-06-07,17:19,PROD-1019,Running Shorts,Activewear,XXL,Olive Green,1,54.87,13.72,41.15,Digital Branch,PayPal,Returning,4.9
+TX-50405,2025-06-07,11:07,PROD-1015,Winter Coat,Outerwear,M,Olive Green,1,139.31,27.86,111.45,Digital Branch,Cash,New,4.7
+TX-50406,2025-06-08,20:26,PROD-1015,Winter Coat,Outerwear,XS,Beige,1,139.31,0.0,139.31,Digital Branch,Credit Card,Returning,3.8
+TX-50407,2025-06-08,17:50,PROD-1016,Windbreaker,Outerwear,M,Classic Matt,1,136.49,0.0,136.49,Digital Branch,Cash,Returning,3.6
+TX-50408,2025-06-09,11:49,PROD-1011,Skirts,Bottomwear,XXL,Navy Blue,1,72.22,0.0,72.22,Digital Branch,Apple Pay,Returning,4.3
+TX-50409,2025-06-09,14:28,PROD-1011,Skirts,Bottomwear,XXL,Classic Matt,1,72.22,0.0,72.22,Digital Branch,Cash,Returning,4.4
+TX-50410,2025-06-09,15:19,PROD-1024,Baseball Cap,Accessories,,Olive Green,2,14.71,0.0,29.42,Digital Branch,Credit Card,New,4.0
+TX-50411,2025-06-09,17:27,PROD-1022,Beanie,Accessories,,Beige,1,16.86,0.0,16.86,Digital Branch,PayPal,Returning,4.7
+TX-50412,2025-06-10,17:39,PROD-1007,Jeans,Bottomwear,L,Navy Blue,2,41.05,0.0,82.1,Los Angeles Branch,Cash,New,4.6
+TX-50413,2025-06-10,17:47,PROD-1008,Chinos,Bottomwear,L,Charcoal,1,65.99,0.0,65.99,Digital Branch,Apple Pay,Returning,4.5
+TX-50414,2025-06-11,20:13,PROD-1013,Denim Jacket,Outerwear,L,Navy Blue,1,146.99,0.0,146.99,New York Branch,Credit Card,Returning,3.8
+TX-50415,2025-06-11,11:16,PROD-1001,T-Shirt,Topwear,XL,Classic Matt,1,40.98,0.0,40.98,Digital Branch,Credit Card,New,3.8
+TX-50416,2025-06-11,09:10,PROD-1023,Socks Pack,Accessories,,Black,1,14.35,1.44,12.91,Los Angeles Branch,Cash,Returning,3.5
+TX-50417,2025-06-11,10:35,PROD-1016,Windbreaker,Outerwear,L,Charcoal,1,136.49,0.0,136.49,Los Angeles Branch,Cash,New,3.9
+TX-50418,2025-06-11,10:00,PROD-1005,Hoodie,Topwear,M,Classic Matt,1,35.54,0.0,35.54,Los Angeles Branch,Credit Card,Returning,4.2
+TX-50419,2025-06-11,15:44,PROD-1022,Beanie,Accessories,,Charcoal,1,16.86,0.0,16.86,Los Angeles Branch,Credit Card,Returning,4.8
+TX-50420,2025-06-11,15:18,PROD-1024,Baseball Cap,Accessories,,Beige,2,14.71,0.0,29.42,Digital Branch,Credit Card,New,3.6
+TX-50421,2025-06-12,11:18,PROD-1005,Hoodie,Topwear,XL,Burgundy,1,35.54,0.0,35.54,New York Branch,Cash,Returning,4.1
+TX-50422,2025-06-13,12:44,PROD-1004,Blouse,Topwear,S,Olive Green,1,47.29,0.0,47.29,Digital Branch,PayPal,Returning,4.4
+TX-50423,2025-06-13,15:04,PROD-1015,Winter Coat,Outerwear,XXL,Beige,1,139.31,0.0,139.31,Los Angeles Branch,Apple Pay,New,3.8
+TX-50424,2025-06-14,11:59,PROD-1020,Track Jacket,Activewear,XS,Navy Blue,1,55.84,0.0,55.84,Los Angeles Branch,Cash,Returning,4.5
+TX-50425,2025-06-15,20:50,PROD-1023,Socks Pack,Accessories,,Navy Blue,2,14.35,2.87,25.83,Digital Branch,Apple Pay,New,4.2
+TX-50426,2025-06-15,17:42,PROD-1004,Blouse,Topwear,XL,Burgundy,2,47.29,23.64,70.94,Digital Branch,Cash,New,3.9
+TX-50427,2025-06-15,11:27,PROD-1020,Track Jacket,Activewear,XS,Charcoal,1,55.84,0.0,55.84,Digital Branch,Apple Pay,Returning,4.5
+TX-50428,2025-06-15,16:14,PROD-1006,Sweater,Topwear,L,Black,1,30.46,3.05,27.41,Digital Branch,PayPal,New,3.5
+TX-50429,2025-06-16,10:58,PROD-1001,T-Shirt,Topwear,M,Navy Blue,1,40.98,0.0,40.98,New York Branch,Credit Card,Returning,4.6
+TX-50430,2025-06-16,21:09,PROD-1008,Chinos,Bottomwear,S,White,1,65.99,0.0,65.99,Digital Branch,PayPal,New,4.7
+TX-50431,2025-06-17,08:10,PROD-1019,Running Shorts,Activewear,XXL,Black,1,54.87,0.0,54.87,Los Angeles Branch,Credit Card,Returning,3.7
+TX-50432,2025-06-17,12:38,PROD-1002,Casual Shirt,Topwear,XL,Classic Matt,1,31.87,0.0,31.87,Los Angeles Branch,PayPal,New,4.1
+TX-50433,2025-06-17,21:36,PROD-1024,Baseball Cap,Accessories,,Burgundy,1,14.71,3.68,11.03,Los Angeles Branch,Apple Pay,Returning,3.8
+TX-50434,2025-06-17,12:28,PROD-1005,Hoodie,Topwear,XXL,White,1,35.54,0.0,35.54,Digital Branch,Apple Pay,New,4.9
+TX-50435,2025-06-18,15:44,PROD-1005,Hoodie,Topwear,M,Charcoal,1,35.54,0.0,35.54,Digital Branch,Apple Pay,Returning,4.3
+TX-50436,2025-06-19,19:25,PROD-1023,Socks Pack,Accessories,,Classic Matt,1,14.35,0.0,14.35,Los Angeles Branch,Apple Pay,New,3.6
+TX-50437,2025-06-20,16:34,PROD-1012,Joggers,Bottomwear,XXL,Light Blue,1,53.6,0.0,53.6,Los Angeles Branch,Apple Pay,Returning,3.9
+TX-50438,2025-06-20,15:05,PROD-1010,Shorts,Bottomwear,S,Black,2,72.37,0.0,144.74,Digital Branch,Cash,Returning,4.8
+TX-50439,2025-06-20,08:56,PROD-1017,Leggings,Activewear,M,Black,1,46.08,0.0,46.08,New York Branch,Credit Card,Returning,4.2
+TX-50440,2025-06-21,19:20,PROD-1012,Joggers,Bottomwear,L,Burgundy,2,53.6,10.72,96.48,Digital Branch,Cash,New,4.7
+TX-50441,2025-06-21,12:01,PROD-1024,Baseball Cap,Accessories,,Black,1,14.71,0.0,14.71,Los Angeles Branch,Credit Card,New,4.5
+TX-50442,2025-06-21,11:43,PROD-1019,Running Shorts,Activewear,S,Navy Blue,1,54.87,0.0,54.87,Digital Branch,Cash,New,5.0
+TX-50443,2025-06-21,21:36,PROD-1008,Chinos,Bottomwear,XS,Light Blue,1,65.99,0.0,65.99,New York Branch,PayPal,New,4.4
+TX-50444,2025-06-23,08:48,PROD-1004,Blouse,Topwear,S,Classic Matt,1,47.29,0.0,47.29,Digital Branch,PayPal,New,4.9
+TX-50445,2025-06-23,21:17,PROD-1001,T-Shirt,Topwear,S,Light Blue,1,40.98,10.24,30.74,Digital Branch,PayPal,New,4.8
+TX-50446,2025-06-24,08:48,PROD-1003,Formal Shirt,Topwear,M,Beige,1,43.4,0.0,43.4,Digital Branch,Cash,Returning,4.4
+TX-50447,2025-06-24,10:30,PROD-1020,Track Jacket,Activewear,M,Navy Blue,1,55.84,0.0,55.84,Los Angeles Branch,Cash,New,4.6
+TX-50448,2025-06-25,18:28,PROD-1023,Socks Pack,Accessories,,White,1,14.35,0.0,14.35,New York Branch,Cash,Returning,4.3
+TX-50449,2025-06-25,12:11,PROD-1010,Shorts,Bottomwear,XS,Olive Green,1,72.37,0.0,72.37,New York Branch,Credit Card,New,4.7
+TX-50450,2025-06-25,14:40,PROD-1015,Winter Coat,Outerwear,S,White,1,139.31,13.93,125.38,New York Branch,Cash,Returning,4.3
+TX-50451,2025-06-26,15:05,PROD-1019,Running Shorts,Activewear,XXL,Charcoal,2,54.87,0.0,109.74,Digital Branch,Apple Pay,New,4.8
+TX-50452,2025-06-26,13:26,PROD-1003,Formal Shirt,Topwear,XL,Black,3,43.4,0.0,130.2,New York Branch,Apple Pay,New,4.6
+TX-50453,2025-06-26,13:42,PROD-1002,Casual Shirt,Topwear,XS,Charcoal,1,31.87,0.0,31.87,Digital Branch,Apple Pay,Returning,4.2
+TX-50454,2025-06-26,21:10,PROD-1014,Blazer,Outerwear,M,Light Blue,1,86.48,0.0,86.48,Los Angeles Branch,Apple Pay,New,3.9
+TX-50455,2025-06-27,14:44,PROD-1017,Leggings,Activewear,XXL,Light Blue,1,46.08,0.0,46.08,Los Angeles Branch,Credit Card,Returning,3.9
+TX-50456,2025-06-27,12:42,PROD-1002,Casual Shirt,Topwear,L,White,1,31.87,7.97,23.9,Digital Branch,Apple Pay,New,4.5
+TX-50457,2025-06-30,21:48,PROD-1005,Hoodie,Topwear,S,Black,1,35.54,0.0,35.54,Digital Branch,Cash,New,4.6
+TX-50458,2025-06-30,08:29,PROD-1006,Sweater,Topwear,XXL,Navy Blue,1,30.46,0.0,30.46,Digital Branch,Credit Card,Returning,4.3
+TX-50459,2025-06-30,13:16,PROD-1010,Shorts,Bottomwear,L,Burgundy,1,72.37,0.0,72.37,New York Branch,Cash,New,4.4
+TX-50460,2025-06-30,09:49,PROD-1019,Running Shorts,Activewear,XL,Navy Blue,2,54.87,0.0,109.74,Digital Branch,Apple Pay,New,3.9
+TX-50461,2025-06-30,21:32,PROD-1018,Sports Bra,Activewear,XXL,Olive Green,1,41.35,0.0,41.35,Digital Branch,Cash,Returning,3.6
+TX-50462,2025-07-01,08:42,PROD-1006,Sweater,Topwear,XL,Black,3,30.46,0.0,91.38,Digital Branch,Apple Pay,Returning,3.9
+TX-50463,2025-07-01,16:29,PROD-1011,Skirts,Bottomwear,L,Classic Matt,1,72.22,0.0,72.22,Los Angeles Branch,Apple Pay,Returning,3.9
+TX-50464,2025-07-02,08:12,PROD-1005,Hoodie,Topwear,M,Navy Blue,1,35.54,0.0,35.54,New York Branch,Apple Pay,Returning,4.0
+TX-50465,2025-07-03,13:39,PROD-1003,Formal Shirt,Topwear,S,Beige,1,43.4,0.0,43.4,Los Angeles Branch,PayPal,Returning,4.3
+TX-50466,2025-07-03,15:40,PROD-1020,Track Jacket,Activewear,XXL,Black,1,55.84,0.0,55.84,New York Branch,Cash,Returning,3.7
+TX-50467,2025-07-03,20:03,PROD-1011,Skirts,Bottomwear,L,Charcoal,1,72.22,0.0,72.22,Digital Branch,Apple Pay,Returning,3.8
+TX-50468,2025-07-04,12:35,PROD-1023,Socks Pack,Accessories,,Light Blue,1,14.35,0.0,14.35,Digital Branch,PayPal,Returning,4.5
+TX-50469,2025-07-04,12:28,PROD-1002,Casual Shirt,Topwear,M,White,1,31.87,0.0,31.87,Digital Branch,Cash,Returning,4.6
+TX-50470,2025-07-04,19:31,PROD-1002,Casual Shirt,Topwear,XL,Beige,1,31.87,0.0,31.87,Digital Branch,Credit Card,New,3.6
+TX-50471,2025-07-04,08:40,PROD-1002,Casual Shirt,Topwear,S,Light Blue,1,31.87,0.0,31.87,Los Angeles Branch,Apple Pay,Returning,4.1
+TX-50472,2025-07-05,20:15,PROD-1020,Track Jacket,Activewear,XXL,White,1,55.84,0.0,55.84,Digital Branch,Cash,Returning,4.3
+TX-50473,2025-07-05,10:19,PROD-1024,Baseball Cap,Accessories,,Light Blue,3,14.71,0.0,44.13,New York Branch,Credit Card,New,4.1
+TX-50474,2025-07-05,08:35,PROD-1021,Leather Belt,Accessories,,Black,1,24.97,0.0,24.97,Los Angeles Branch,Cash,Returning,3.8
+TX-50475,2025-07-05,09:14,PROD-1003,Formal Shirt,Topwear,XS,White,2,43.4,0.0,86.8,New York Branch,PayPal,New,4.1
+TX-50476,2025-07-06,09:29,PROD-1011,Skirts,Bottomwear,XS,Navy Blue,1,72.22,0.0,72.22,Digital Branch,Credit Card,New,4.9
+TX-50477,2025-07-06,18:53,PROD-1023,Socks Pack,Accessories,,Beige,1,14.35,0.0,14.35,New York Branch,Credit Card,New,4.4
+TX-50478,2025-07-06,15:59,PROD-1022,Beanie,Accessories,,Classic Matt,3,16.86,0.0,50.58,Digital Branch,PayPal,Returning,4.5
+TX-50479,2025-07-06,12:32,PROD-1014,Blazer,Outerwear,L,Classic Matt,1,86.48,0.0,86.48,Digital Branch,PayPal,New,4.8
+TX-50480,2025-07-07,12:26,PROD-1015,Winter Coat,Outerwear,M,Black,1,139.31,0.0,139.31,Digital Branch,PayPal,New,4.6
+TX-50481,2025-07-07,15:30,PROD-1013,Denim Jacket,Outerwear,XS,Olive Green,1,146.99,0.0,146.99,New York Branch,Apple Pay,Returning,4.1
+TX-50482,2025-07-08,15:35,PROD-1010,Shorts,Bottomwear,L,Navy Blue,1,72.37,0.0,72.37,New York Branch,PayPal,New,3.5
+TX-50483,2025-07-08,14:12,PROD-1023,Socks Pack,Accessories,,Black,1,14.35,0.0,14.35,New York Branch,PayPal,Returning,4.0
+TX-50484,2025-07-08,17:32,PROD-1020,Track Jacket,Activewear,L,Navy Blue,1,55.84,13.96,41.88,Los Angeles Branch,Cash,Returning,4.6
+TX-50485,2025-07-09,10:55,PROD-1003,Formal Shirt,Topwear,XXL,Black,1,43.4,0.0,43.4,Los Angeles Branch,Credit Card,Returning,4.8
+TX-50486,2025-07-09,12:49,PROD-1019,Running Shorts,Activewear,XS,Charcoal,1,54.87,10.97,43.9,Los Angeles Branch,Apple Pay,New,4.9
+TX-50487,2025-07-09,21:26,PROD-1017,Leggings,Activewear,XS,Light Blue,1,46.08,0.0,46.08,Los Angeles Branch,Cash,New,4.1
+TX-50488,2025-07-09,20:32,PROD-1021,Leather Belt,Accessories,,Beige,2,24.97,12.48,37.46,Digital Branch,Cash,Returning,4.6
+TX-50489,2025-07-10,21:00,PROD-1005,Hoodie,Topwear,XS,Light Blue,1,35.54,0.0,35.54,Los Angeles Branch,Credit Card,Returning,4.3
+TX-50490,2025-07-10,19:19,PROD-1004,Blouse,Topwear,L,Classic Matt,1,47.29,0.0,47.29,Los Angeles Branch,PayPal,Returning,4.4
+TX-50491,2025-07-10,17:37,PROD-1009,Formal Trousers,Bottomwear,M,Light Blue,1,48.81,0.0,48.81,Digital Branch,Cash,New,3.8
+TX-50492,2025-07-10,15:55,PROD-1022,Beanie,Accessories,,White,1,16.86,0.0,16.86,Digital Branch,Credit Card,Returning,3.8
+TX-50493,2025-07-11,15:34,PROD-1009,Formal Trousers,Bottomwear,XS,Light Blue,1,48.81,9.76,39.05,Los Angeles Branch,PayPal,Returning,4.2
+TX-50494,2025-07-11,13:21,PROD-1009,Formal Trousers,Bottomwear,M,Black,1,48.81,0.0,48.81,Digital Branch,Apple Pay,New,3.5
+TX-50495,2025-07-12,20:34,PROD-1012,Joggers,Bottomwear,M,Beige,1,53.6,0.0,53.6,Digital Branch,Credit Card,New,4.0
+TX-50496,2025-07-12,15:59,PROD-1021,Leather Belt,Accessories,,Classic Matt,1,24.97,0.0,24.97,Los Angeles Branch,Credit Card,New,4.5
+TX-50497,2025-07-12,21:12,PROD-1020,Track Jacket,Activewear,L,Olive Green,1,55.84,0.0,55.84,Digital Branch,Credit Card,Returning,4.1
+TX-50498,2025-07-12,11:36,PROD-1004,Blouse,Topwear,XL,Beige,1,47.29,0.0,47.29,New York Branch,Cash,New,3.7
+TX-50499,2025-07-13,11:54,PROD-1019,Running Shorts,Activewear,S,Beige,1,54.87,0.0,54.87,Digital Branch,Cash,Returning,4.2
+TX-50500,2025-07-13,14:02,PROD-1011,Skirts,Bottomwear,S,White,1,72.22,0.0,72.22,Digital Branch,Apple Pay,Returning,3.7
+TX-50501,2025-07-14,19:30,PROD-1013,Denim Jacket,Outerwear,L,Light Blue,1,146.99,14.7,132.29,Digital Branch,Cash,Returning,4.4
+TX-50502,2025-07-14,20:24,PROD-1019,Running Shorts,Activewear,M,White,1,54.87,0.0,54.87,New York Branch,Apple Pay,New,3.5
+TX-50503,2025-07-14,18:50,PROD-1023,Socks Pack,Accessories,,Navy Blue,2,14.35,0.0,28.7,Digital Branch,Credit Card,New,4.1
+TX-50504,2025-07-14,18:09,PROD-1022,Beanie,Accessories,,Navy Blue,1,16.86,0.0,16.86,Digital Branch,Apple Pay,New,4.3
+TX-50505,2025-07-14,08:08,PROD-1009,Formal Trousers,Bottomwear,M,Burgundy,1,48.81,0.0,48.81,Digital Branch,Apple Pay,New,3.5
+TX-50506,2025-07-15,17:21,PROD-1020,Track Jacket,Activewear,S,Olive Green,1,55.84,0.0,55.84,Digital Branch,Cash,Returning,4.5
+TX-50507,2025-07-15,09:55,PROD-1010,Shorts,Bottomwear,L,Light Blue,1,72.37,0.0,72.37,Los Angeles Branch,Cash,Returning,3.7
+TX-50508,2025-07-15,15:06,PROD-1001,T-Shirt,Topwear,L,Navy Blue,1,40.98,0.0,40.98,Los Angeles Branch,Credit Card,New,4.2
+TX-50509,2025-07-15,15:00,PROD-1015,Winter Coat,Outerwear,L,Burgundy,1,139.31,0.0,139.31,New York Branch,Apple Pay,New,3.6
+TX-50510,2025-07-15,10:26,PROD-1017,Leggings,Activewear,L,Light Blue,2,46.08,0.0,92.16,New York Branch,Apple Pay,New,4.1
+TX-50511,2025-07-16,18:09,PROD-1018,Sports Bra,Activewear,XXL,Light Blue,1,41.35,0.0,41.35,Digital Branch,Cash,Returning,3.8
+TX-50512,2025-07-16,15:50,PROD-1003,Formal Shirt,Topwear,S,Olive Green,2,43.4,0.0,86.8,Digital Branch,Apple Pay,Returning,4.0
+TX-50513,2025-07-16,13:39,PROD-1023,Socks Pack,Accessories,,Navy Blue,2,14.35,5.74,22.96,Los Angeles Branch,Cash,Returning,4.6
+TX-50514,2025-07-16,14:41,PROD-1016,Windbreaker,Outerwear,S,White,1,136.49,0.0,136.49,Los Angeles Branch,Apple Pay,New,4.1
+TX-50515,2025-07-17,21:21,PROD-1011,Skirts,Bottomwear,L,Navy Blue,1,72.22,0.0,72.22,Los Angeles Branch,Credit Card,Returning,4.6
+TX-50516,2025-07-17,18:54,PROD-1002,Casual Shirt,Topwear,XL,Navy Blue,2,31.87,0.0,63.74,New York Branch,PayPal,Returning,4.7
+TX-50517,2025-07-18,14:20,PROD-1003,Formal Shirt,Topwear,S,Light Blue,1,43.4,0.0,43.4,Digital Branch,PayPal,New,3.9
+TX-50518,2025-07-18,19:56,PROD-1012,Joggers,Bottomwear,S,Navy Blue,1,53.6,0.0,53.6,Los Angeles Branch,Credit Card,Returning,3.6
+TX-50519,2025-07-19,15:55,PROD-1009,Formal Trousers,Bottomwear,M,Beige,1,48.81,0.0,48.81,Digital Branch,PayPal,New,3.5
+TX-50520,2025-07-20,08:39,PROD-1019,Running Shorts,Activewear,XL,Black,1,54.87,0.0,54.87,Digital Branch,Cash,Returning,4.3
+TX-50521,2025-07-20,11:40,PROD-1003,Formal Shirt,Topwear,L,Light Blue,1,43.4,10.85,32.55,Digital Branch,Apple Pay,New,5.0
+TX-50522,2025-07-21,12:14,PROD-1017,Leggings,Activewear,S,Beige,1,46.08,0.0,46.08,Digital Branch,Apple Pay,Returning,4.0
+TX-50523,2025-07-21,09:27,PROD-1022,Beanie,Accessories,,Navy Blue,1,16.86,0.0,16.86,New York Branch,Cash,New,4.5
+TX-50524,2025-07-21,20:40,PROD-1023,Socks Pack,Accessories,,Olive Green,1,14.35,0.0,14.35,Digital Branch,PayPal,New,4.7
+TX-50525,2025-07-21,21:06,PROD-1015,Winter Coat,Outerwear,XS,Light Blue,1,139.31,0.0,139.31,Digital Branch,PayPal,New,4.5
+TX-50526,2025-07-21,10:44,PROD-1012,Joggers,Bottomwear,XL,Olive Green,2,53.6,0.0,107.2,New York Branch,Cash,Returning,4.6
+TX-50527,2025-07-21,08:02,PROD-1012,Joggers,Bottomwear,XL,White,1,53.6,0.0,53.6,New York Branch,Credit Card,Returning,4.9
+TX-50528,2025-07-22,20:03,PROD-1023,Socks Pack,Accessories,,Black,1,14.35,0.0,14.35,New York Branch,Credit Card,Returning,3.8
+TX-50529,2025-07-22,13:23,PROD-1020,Track Jacket,Activewear,XS,Black,1,55.84,0.0,55.84,New York Branch,Apple Pay,New,3.5
+TX-50530,2025-07-22,10:15,PROD-1011,Skirts,Bottomwear,XS,Light Blue,2,72.22,0.0,144.44,Los Angeles Branch,Credit Card,Returning,3.7
+TX-50531,2025-07-22,14:36,PROD-1021,Leather Belt,Accessories,,Beige,1,24.97,6.24,18.73,Los Angeles Branch,Cash,Returning,3.7
+TX-50532,2025-07-23,20:11,PROD-1021,Leather Belt,Accessories,,White,2,24.97,0.0,49.94,Digital Branch,Apple Pay,Returning,4.5
+TX-50533,2025-07-23,10:05,PROD-1023,Socks Pack,Accessories,,Beige,1,14.35,0.0,14.35,Digital Branch,PayPal,Returning,4.3
+TX-50534,2025-07-23,21:24,PROD-1007,Jeans,Bottomwear,S,Burgundy,1,41.05,0.0,41.05,Los Angeles Branch,Apple Pay,Returning,3.8
+TX-50535,2025-07-23,18:15,PROD-1011,Skirts,Bottomwear,XXL,Charcoal,1,72.22,0.0,72.22,New York Branch,Apple Pay,New,4.5
+TX-50536,2025-07-23,17:09,PROD-1018,Sports Bra,Activewear,M,Olive Green,1,41.35,0.0,41.35,Digital Branch,Cash,New,4.7
+TX-50537,2025-07-23,15:40,PROD-1007,Jeans,Bottomwear,XL,Burgundy,1,41.05,0.0,41.05,Los Angeles Branch,Cash,New,3.8
+TX-50538,2025-07-24,15:16,PROD-1007,Jeans,Bottomwear,XS,Burgundy,1,41.05,4.1,36.95,Los Angeles Branch,Cash,Returning,4.4
+TX-50539,2025-07-24,08:57,PROD-1022,Beanie,Accessories,,Olive Green,1,16.86,0.0,16.86,Digital Branch,PayPal,New,4.6
+TX-50540,2025-07-24,15:57,PROD-1012,Joggers,Bottomwear,S,Classic Matt,1,53.6,5.36,48.24,Digital Branch,PayPal,Returning,3.7
+TX-50541,2025-07-25,18:34,PROD-1009,Formal Trousers,Bottomwear,S,Beige,1,48.81,0.0,48.81,New York Branch,Credit Card,Returning,4.7
+TX-50542,2025-07-25,09:28,PROD-1015,Winter Coat,Outerwear,XL,Classic Matt,1,139.31,0.0,139.31,Digital Branch,PayPal,Returning,4.9
+TX-50543,2025-07-27,17:19,PROD-1022,Beanie,Accessories,,Light Blue,3,16.86,0.0,50.58,Los Angeles Branch,Credit Card,Returning,3.7
+TX-50544,2025-07-27,14:44,PROD-1015,Winter Coat,Outerwear,XXL,Classic Matt,1,139.31,0.0,139.31,Digital Branch,Credit Card,New,3.5
+TX-50545,2025-07-28,15:54,PROD-1024,Baseball Cap,Accessories,,Beige,2,14.71,0.0,29.42,Digital Branch,PayPal,New,4.0
+TX-50546,2025-07-28,11:24,PROD-1004,Blouse,Topwear,XS,Olive Green,1,47.29,0.0,47.29,Digital Branch,Apple Pay,Returning,4.5
+TX-50547,2025-07-28,15:06,PROD-1016,Windbreaker,Outerwear,S,Light Blue,1,136.49,0.0,136.49,Digital Branch,Cash,Returning,4.9
+TX-50548,2025-07-29,14:36,PROD-1021,Leather Belt,Accessories,,Navy Blue,1,24.97,0.0,24.97,Los Angeles Branch,Apple Pay,Returning,4.1
+TX-50549,2025-07-29,17:18,PROD-1005,Hoodie,Topwear,L,Charcoal,1,35.54,0.0,35.54,New York Branch,PayPal,New,4.6
+TX-50550,2025-07-29,12:01,PROD-1004,Blouse,Topwear,XL,Charcoal,1,47.29,9.46,37.83,New York Branch,Cash,Returning,3.6
+TX-50551,2025-07-30,18:25,PROD-1017,Leggings,Activewear,XXL,Beige,1,46.08,0.0,46.08,New York Branch,Apple Pay,Returning,4.5
+TX-50552,2025-07-30,08:36,PROD-1020,Track Jacket,Activewear,XL,Navy Blue,1,55.84,0.0,55.84,Los Angeles Branch,PayPal,Returning,4.4
+TX-50553,2025-07-30,18:49,PROD-1018,Sports Bra,Activewear,M,White,1,41.35,8.27,33.08,Digital Branch,Cash,New,3.7
+TX-50554,2025-07-30,08:58,PROD-1008,Chinos,Bottomwear,L,Black,1,65.99,0.0,65.99,Digital Branch,Apple Pay,Returning,4.7
+TX-50555,2025-07-30,19:31,PROD-1002,Casual Shirt,Topwear,XXL,Charcoal,1,31.87,0.0,31.87,New York Branch,PayPal,Returning,4.8
+TX-50556,2025-07-31,12:49,PROD-1024,Baseball Cap,Accessories,,Black,2,14.71,0.0,29.42,Los Angeles Branch,Credit Card,New,4.4
+TX-50557,2025-07-31,11:38,PROD-1012,Joggers,Bottomwear,XL,Light Blue,1,53.6,0.0,53.6,New York Branch,Apple Pay,New,3.7
+TX-50558,2025-08-01,13:14,PROD-1012,Joggers,Bottomwear,L,Navy Blue,1,53.6,0.0,53.6,New York Branch,Credit Card,Returning,5.0
+TX-50559,2025-08-01,11:39,PROD-1001,T-Shirt,Topwear,M,Light Blue,1,40.98,4.1,36.88,New York Branch,Apple Pay,New,4.7
+TX-50560,2025-08-01,18:48,PROD-1013,Denim Jacket,Outerwear,L,Olive Green,1,146.99,0.0,146.99,Digital Branch,Cash,Returning,4.0
+TX-50561,2025-08-01,20:42,PROD-1011,Skirts,Bottomwear,M,Light Blue,1,72.22,0.0,72.22,Los Angeles Branch,Cash,Returning,4.1
+TX-50562,2025-08-02,21:08,PROD-1020,Track Jacket,Activewear,L,Black,1,55.84,0.0,55.84,Los Angeles Branch,Cash,New,4.1
+TX-50563,2025-08-02,09:57,PROD-1015,Winter Coat,Outerwear,XS,Burgundy,1,139.31,0.0,139.31,New York Branch,PayPal,Returning,4.3
+TX-50564,2025-08-02,18:02,PROD-1010,Shorts,Bottomwear,L,White,1,72.37,0.0,72.37,Digital Branch,Apple Pay,New,4.0
+TX-50565,2025-08-03,20:28,PROD-1013,Denim Jacket,Outerwear,XXL,Burgundy,1,146.99,0.0,146.99,New York Branch,Apple Pay,Returning,4.8
+TX-50566,2025-08-03,17:23,PROD-1016,Windbreaker,Outerwear,L,White,2,136.49,0.0,272.98,New York Branch,PayPal,New,4.7
+TX-50567,2025-08-04,10:05,PROD-1018,Sports Bra,Activewear,M,Beige,1,41.35,0.0,41.35,Digital Branch,Credit Card,Returning,3.7
+TX-50568,2025-08-05,12:20,PROD-1006,Sweater,Topwear,XXL,Beige,1,30.46,0.0,30.46,New York Branch,PayPal,Returning,4.9
+TX-50569,2025-08-05,14:11,PROD-1018,Sports Bra,Activewear,XS,Beige,1,41.35,0.0,41.35,Los Angeles Branch,PayPal,New,4.5
+TX-50570,2025-08-05,10:50,PROD-1023,Socks Pack,Accessories,,Navy Blue,1,14.35,0.0,14.35,Digital Branch,Credit Card,New,4.7
+TX-50571,2025-08-06,13:33,PROD-1018,Sports Bra,Activewear,L,Beige,1,41.35,0.0,41.35,Digital Branch,Cash,Returning,4.6
+TX-50572,2025-08-06,12:53,PROD-1005,Hoodie,Topwear,S,Beige,1,35.54,0.0,35.54,Digital Branch,Cash,Returning,4.2
+TX-50573,2025-08-06,12:58,PROD-1024,Baseball Cap,Accessories,,Burgundy,1,14.71,0.0,14.71,Digital Branch,PayPal,New,4.6
+TX-50574,2025-08-07,15:51,PROD-1018,Sports Bra,Activewear,XS,Beige,2,41.35,0.0,82.7,Digital Branch,Apple Pay,Returning,4.9
+TX-50575,2025-08-07,19:55,PROD-1012,Joggers,Bottomwear,M,Burgundy,1,53.6,0.0,53.6,Los Angeles Branch,Cash,Returning,3.9
+TX-50576,2025-08-07,20:07,PROD-1006,Sweater,Topwear,M,Beige,1,30.46,0.0,30.46,Los Angeles Branch,Cash,New,4.7
+TX-50577,2025-08-07,09:09,PROD-1011,Skirts,Bottomwear,M,Burgundy,1,72.22,0.0,72.22,New York Branch,Apple Pay,Returning,4.3
+TX-50578,2025-08-08,11:55,PROD-1022,Beanie,Accessories,,Olive Green,1,16.86,0.0,16.86,Digital Branch,Cash,Returning,4.2
+TX-50579,2025-08-08,19:43,PROD-1006,Sweater,Topwear,M,Black,1,30.46,0.0,30.46,Digital Branch,Apple Pay,Returning,4.2
+TX-50580,2025-08-09,21:51,PROD-1012,Joggers,Bottomwear,L,Burgundy,1,53.6,0.0,53.6,Digital Branch,Credit Card,Returning,4.6
+TX-50581,2025-08-09,13:05,PROD-1019,Running Shorts,Activewear,L,Olive Green,1,54.87,0.0,54.87,Digital Branch,PayPal,Returning,3.9
+TX-50582,2025-08-09,14:00,PROD-1010,Shorts,Bottomwear,XS,Classic Matt,1,72.37,0.0,72.37,Digital Branch,Cash,New,4.8
+TX-50583,2025-08-09,16:07,PROD-1004,Blouse,Topwear,XS,Black,1,47.29,0.0,47.29,New York Branch,Cash,New,4.7
+TX-50584,2025-08-09,13:43,PROD-1011,Skirts,Bottomwear,XS,White,1,72.22,0.0,72.22,Los Angeles Branch,PayPal,New,3.6
+TX-50585,2025-08-09,18:16,PROD-1010,Shorts,Bottomwear,XL,Charcoal,1,72.37,0.0,72.37,Los Angeles Branch,Cash,Returning,4.8
+TX-50586,2025-08-10,14:52,PROD-1024,Baseball Cap,Accessories,,Charcoal,3,14.71,0.0,44.13,Los Angeles Branch,Credit Card,Returning,3.9
+TX-50587,2025-08-10,13:06,PROD-1003,Formal Shirt,Topwear,XXL,White,1,43.4,8.68,34.72,Digital Branch,Credit Card,Returning,4.2
+TX-50588,2025-08-11,11:30,PROD-1004,Blouse,Topwear,L,White,1,47.29,0.0,47.29,Digital Branch,Credit Card,New,4.4
+TX-50589,2025-08-12,17:56,PROD-1016,Windbreaker,Outerwear,L,Black,1,136.49,0.0,136.49,Digital Branch,PayPal,Returning,4.1
+TX-50590,2025-08-13,13:58,PROD-1024,Baseball Cap,Accessories,,Burgundy,3,14.71,0.0,44.13,Digital Branch,Cash,New,3.5
+TX-50591,2025-08-13,11:41,PROD-1024,Baseball Cap,Accessories,,Classic Matt,1,14.71,0.0,14.71,New York Branch,Apple Pay,Returning,4.8
+TX-50592,2025-08-14,18:52,PROD-1002,Casual Shirt,Topwear,S,Classic Matt,1,31.87,0.0,31.87,Digital Branch,Credit Card,Returning,3.8
+TX-50593,2025-08-14,19:19,PROD-1013,Denim Jacket,Outerwear,M,Charcoal,1,146.99,0.0,146.99,Digital Branch,PayPal,Returning,3.8
+TX-50594,2025-08-15,14:07,PROD-1011,Skirts,Bottomwear,XXL,Charcoal,1,72.22,0.0,72.22,New York Branch,Cash,New,4.7
+TX-50595,2025-08-15,08:02,PROD-1003,Formal Shirt,Topwear,S,Black,2,43.4,0.0,86.8,New York Branch,Credit Card,New,4.0
+TX-50596,2025-08-15,15:07,PROD-1018,Sports Bra,Activewear,XL,Burgundy,1,41.35,10.34,31.01,New York Branch,Credit Card,Returning,4.8
+TX-50597,2025-08-15,11:56,PROD-1010,Shorts,Bottomwear,M,Burgundy,1,72.37,18.09,54.28,Digital Branch,PayPal,Returning,4.6
+TX-50598,2025-08-15,10:24,PROD-1007,Jeans,Bottomwear,XS,White,1,41.05,10.26,30.79,Digital Branch,Apple Pay,Returning,3.9
+TX-50599,2025-08-16,13:42,PROD-1003,Formal Shirt,Topwear,XXL,Olive Green,1,43.4,10.85,32.55,Los Angeles Branch,Apple Pay,Returning,3.5
+TX-50600,2025-08-16,19:34,PROD-1019,Running Shorts,Activewear,L,Olive Green,1,54.87,0.0,54.87,Los Angeles Branch,PayPal,Returning,4.9
+TX-50601,2025-08-16,17:47,PROD-1008,Chinos,Bottomwear,XS,Olive Green,2,65.99,0.0,131.98,Los Angeles Branch,Credit Card,New,3.6
+TX-50602,2025-08-16,10:56,PROD-1002,Casual Shirt,Topwear,XS,Black,2,31.87,0.0,63.74,New York Branch,Apple Pay,Returning,4.6
+TX-50603,2025-08-16,18:06,PROD-1017,Leggings,Activewear,L,Black,2,46.08,0.0,92.16,Los Angeles Branch,Cash,Returning,4.2
+TX-50604,2025-08-17,15:39,PROD-1010,Shorts,Bottomwear,XS,Navy Blue,1,72.37,0.0,72.37,Digital Branch,Apple Pay,New,4.6
+TX-50605,2025-08-17,12:02,PROD-1008,Chinos,Bottomwear,XS,Classic Matt,1,65.99,0.0,65.99,Digital Branch,Cash,New,4.5
+TX-50606,2025-08-17,13:13,PROD-1018,Sports Bra,Activewear,M,Beige,1,41.35,0.0,41.35,Digital Branch,Cash,Returning,4.5
+TX-50607,2025-08-17,15:15,PROD-1006,Sweater,Topwear,XL,Beige,1,30.46,0.0,30.46,Los Angeles Branch,Credit Card,New,4.2
+TX-50608,2025-08-17,13:06,PROD-1003,Formal Shirt,Topwear,S,Light Blue,2,43.4,21.7,65.1,New York Branch,PayPal,Returning,4.7
+TX-50609,2025-08-18,13:34,PROD-1006,Sweater,Topwear,S,Navy Blue,2,30.46,12.18,48.74,Digital Branch,Cash,New,3.6
+TX-50610,2025-08-18,18:22,PROD-1013,Denim Jacket,Outerwear,XL,Olive Green,1,146.99,36.75,110.24,Los Angeles Branch,Cash,Returning,3.8
+TX-50611,2025-08-19,14:17,PROD-1023,Socks Pack,Accessories,,Beige,1,14.35,0.0,14.35,Los Angeles Branch,Cash,New,4.5
+TX-50612,2025-08-19,09:54,PROD-1010,Shorts,Bottomwear,XL,Charcoal,1,72.37,18.09,54.28,Digital Branch,PayPal,Returning,4.0
+TX-50613,2025-08-19,15:05,PROD-1001,T-Shirt,Topwear,L,Navy Blue,1,40.98,0.0,40.98,New York Branch,Cash,New,4.4
+TX-50614,2025-08-21,11:41,PROD-1005,Hoodie,Topwear,L,Light Blue,1,35.54,7.11,28.43,Los Angeles Branch,Credit Card,New,4.2
+TX-50615,2025-08-21,17:01,PROD-1022,Beanie,Accessories,,Beige,1,16.86,0.0,16.86,New York Branch,PayPal,New,4.3
+TX-50616,2025-08-21,20:21,PROD-1002,Casual Shirt,Topwear,XXL,Black,1,31.87,0.0,31.87,Los Angeles Branch,Apple Pay,Returning,4.1
+TX-50617,2025-08-22,10:50,PROD-1011,Skirts,Bottomwear,XS,Olive Green,1,72.22,0.0,72.22,Los Angeles Branch,Cash,Returning,4.6
+TX-50618,2025-08-22,11:04,PROD-1009,Formal Trousers,Bottomwear,XXL,Burgundy,1,48.81,0.0,48.81,New York Branch,Credit Card,New,4.0
+TX-50619,2025-08-23,20:35,PROD-1021,Leather Belt,Accessories,,Charcoal,2,24.97,9.99,39.95,Los Angeles Branch,PayPal,New,4.6
+TX-50620,2025-08-23,17:13,PROD-1008,Chinos,Bottomwear,L,Burgundy,1,65.99,0.0,65.99,Digital Branch,Apple Pay,New,3.9
+TX-50621,2025-08-23,21:14,PROD-1018,Sports Bra,Activewear,XS,Black,1,41.35,0.0,41.35,Los Angeles Branch,Cash,New,3.9
+TX-50622,2025-08-23,20:09,PROD-1020,Track Jacket,Activewear,XXL,Navy Blue,1,55.84,0.0,55.84,Digital Branch,PayPal,New,3.7
+TX-50623,2025-08-24,17:00,PROD-1012,Joggers,Bottomwear,S,Charcoal,1,53.6,0.0,53.6,Digital Branch,Apple Pay,New,3.8
+TX-50624,2025-08-24,21:09,PROD-1015,Winter Coat,Outerwear,S,Beige,1,139.31,0.0,139.31,Digital Branch,Cash,New,3.7
+TX-50625,2025-08-24,16:16,PROD-1001,T-Shirt,Topwear,S,White,1,40.98,8.2,32.78,New York Branch,PayPal,Returning,4.3
+TX-50626,2025-08-24,10:07,PROD-1023,Socks Pack,Accessories,,Burgundy,2,14.35,0.0,28.7,Digital Branch,Apple Pay,Returning,4.6
+TX-50627,2025-08-24,21:01,PROD-1013,Denim Jacket,Outerwear,XS,Light Blue,1,146.99,0.0,146.99,Digital Branch,Apple Pay,Returning,3.8
+TX-50628,2025-08-25,08:22,PROD-1011,Skirts,Bottomwear,M,White,1,72.22,0.0,72.22,Digital Branch,PayPal,Returning,3.8
+TX-50629,2025-08-25,20:15,PROD-1023,Socks Pack,Accessories,,Classic Matt,1,14.35,0.0,14.35,Digital Branch,Cash,Returning,4.2
+TX-50630,2025-08-25,13:01,PROD-1006,Sweater,Topwear,L,Navy Blue,1,30.46,0.0,30.46,Los Angeles Branch,Apple Pay,Returning,4.6
+TX-50631,2025-08-25,12:03,PROD-1023,Socks Pack,Accessories,,Navy Blue,1,14.35,2.87,11.48,Digital Branch,Apple Pay,New,5.0
+TX-50632,2025-08-25,19:26,PROD-1008,Chinos,Bottomwear,XXL,Burgundy,1,65.99,0.0,65.99,Digital Branch,Cash,New,4.3
+TX-50633,2025-08-26,09:47,PROD-1005,Hoodie,Topwear,L,Beige,1,35.54,0.0,35.54,New York Branch,Cash,Returning,3.9
+TX-50634,2025-08-26,15:28,PROD-1008,Chinos,Bottomwear,XS,Black,1,65.99,0.0,65.99,Digital Branch,Credit Card,Returning,3.7
+TX-50635,2025-08-26,13:32,PROD-1022,Beanie,Accessories,,Light Blue,1,16.86,0.0,16.86,Digital Branch,Credit Card,New,3.8
+TX-50636,2025-08-26,09:28,PROD-1017,Leggings,Activewear,XXL,Burgundy,2,46.08,0.0,92.16,New York Branch,Apple Pay,Returning,3.8
+TX-50637,2025-08-26,11:39,PROD-1011,Skirts,Bottomwear,XS,Light Blue,1,72.22,0.0,72.22,Digital Branch,Credit Card,Returning,3.8
+TX-50638,2025-08-26,19:50,PROD-1022,Beanie,Accessories,,Light Blue,1,16.86,0.0,16.86,New York Branch,PayPal,Returning,3.5
+TX-50639,2025-08-27,21:42,PROD-1017,Leggings,Activewear,L,Olive Green,1,46.08,0.0,46.08,Los Angeles Branch,Cash,New,4.3
+TX-50640,2025-08-27,12:29,PROD-1010,Shorts,Bottomwear,M,Charcoal,1,72.37,0.0,72.37,Los Angeles Branch,PayPal,New,3.9
+TX-50641,2025-08-29,08:03,PROD-1011,Skirts,Bottomwear,M,Classic Matt,1,72.22,7.22,65.0,New York Branch,Credit Card,New,5.0
+TX-50642,2025-08-29,21:25,PROD-1015,Winter Coat,Outerwear,XS,Black,1,139.31,0.0,139.31,New York Branch,Cash,New,4.3
+TX-50643,2025-08-29,18:06,PROD-1012,Joggers,Bottomwear,M,Burgundy,1,53.6,5.36,48.24,Los Angeles Branch,Cash,Returning,4.5
+TX-50644,2025-08-29,19:58,PROD-1007,Jeans,Bottomwear,S,Navy Blue,1,41.05,0.0,41.05,Los Angeles Branch,Cash,Returning,3.7
+TX-50645,2025-08-30,09:57,PROD-1020,Track Jacket,Activewear,M,Olive Green,1,55.84,0.0,55.84,Digital Branch,Apple Pay,New,4.8
+TX-50646,2025-08-30,13:38,PROD-1001,T-Shirt,Topwear,XL,Beige,1,40.98,0.0,40.98,Digital Branch,Credit Card,New,4.2
+TX-50647,2025-08-31,09:08,PROD-1023,Socks Pack,Accessories,,Burgundy,1,14.35,0.0,14.35,New York Branch,Cash,Returning,4.8
+TX-50648,2025-08-31,17:40,PROD-1019,Running Shorts,Activewear,XL,Navy Blue,1,54.87,0.0,54.87,Digital Branch,Apple Pay,Returning,4.4
+TX-50649,2025-08-31,16:45,PROD-1011,Skirts,Bottomwear,XL,Charcoal,1,72.22,0.0,72.22,Digital Branch,Apple Pay,Returning,4.2
+TX-50650,2025-09-01,14:38,PROD-1017,Leggings,Activewear,XS,Olive Green,2,46.08,0.0,92.16,Digital Branch,Credit Card,New,4.2
+TX-50651,2025-09-01,12:29,PROD-1022,Beanie,Accessories,,Olive Green,1,16.86,0.0,16.86,Digital Branch,Credit Card,New,3.8
+TX-50652,2025-09-01,17:27,PROD-1023,Socks Pack,Accessories,,Navy Blue,1,14.35,0.0,14.35,Digital Branch,Cash,New,3.6
+TX-50653,2025-09-02,20:44,PROD-1017,Leggings,Activewear,M,Burgundy,2,46.08,0.0,92.16,Los Angeles Branch,Apple Pay,Returning,4.9
+TX-50654,2025-09-02,21:41,PROD-1011,Skirts,Bottomwear,XS,Classic Matt,1,72.22,0.0,72.22,Los Angeles Branch,Apple Pay,New,4.2
+TX-50655,2025-09-03,20:35,PROD-1007,Jeans,Bottomwear,XXL,Navy Blue,1,41.05,4.1,36.95,New York Branch,PayPal,New,4.7
+TX-50656,2025-09-04,21:13,PROD-1012,Joggers,Bottomwear,XS,Light Blue,1,53.6,0.0,53.6,Digital Branch,Apple Pay,New,4.1
+TX-50657,2025-09-04,15:56,PROD-1018,Sports Bra,Activewear,L,Classic Matt,1,41.35,0.0,41.35,New York Branch,PayPal,New,3.6
+TX-50658,2025-09-04,14:21,PROD-1009,Formal Trousers,Bottomwear,XXL,Charcoal,1,48.81,0.0,48.81,New York Branch,Apple Pay,New,4.4
+TX-50659,2025-09-04,15:25,PROD-1001,T-Shirt,Topwear,L,Burgundy,2,40.98,0.0,81.96,Los Angeles Branch,PayPal,Returning,3.6
+TX-50660,2025-09-04,19:06,PROD-1003,Formal Shirt,Topwear,L,Olive Green,1,43.4,0.0,43.4,Digital Branch,Cash,Returning,3.7
+TX-50661,2025-09-05,14:20,PROD-1009,Formal Trousers,Bottomwear,XL,Light Blue,1,48.81,4.88,43.93,Los Angeles Branch,PayPal,New,4.3
+TX-50662,2025-09-06,12:23,PROD-1001,T-Shirt,Topwear,XS,Black,1,40.98,0.0,40.98,Digital Branch,Cash,Returning,4.0
+TX-50663,2025-09-06,18:59,PROD-1017,Leggings,Activewear,S,Beige,1,46.08,0.0,46.08,Digital Branch,Apple Pay,Returning,5.0
+TX-50664,2025-09-06,09:05,PROD-1023,Socks Pack,Accessories,,Beige,1,14.35,0.0,14.35,Digital Branch,PayPal,Returning,3.7
+TX-50665,2025-09-07,09:05,PROD-1003,Formal Shirt,Topwear,XS,Black,1,43.4,10.85,32.55,Los Angeles Branch,Cash,Returning,4.6
+TX-50666,2025-09-07,09:47,PROD-1018,Sports Bra,Activewear,XL,Black,1,41.35,0.0,41.35,Los Angeles Branch,PayPal,Returning,4.4
+TX-50667,2025-09-08,13:51,PROD-1001,T-Shirt,Topwear,XL,White,1,40.98,0.0,40.98,Digital Branch,Cash,Returning,4.7
+TX-50668,2025-09-08,16:03,PROD-1017,Leggings,Activewear,XL,Olive Green,1,46.08,0.0,46.08,Digital Branch,Apple Pay,New,3.8
+TX-50669,2025-09-08,16:35,PROD-1001,T-Shirt,Topwear,M,White,2,40.98,0.0,81.96,Los Angeles Branch,PayPal,New,4.3
+TX-50670,2025-09-09,18:07,PROD-1004,Blouse,Topwear,XL,Navy Blue,2,47.29,0.0,94.58,Digital Branch,Cash,Returning,4.2
+TX-50671,2025-09-09,13:55,PROD-1016,Windbreaker,Outerwear,S,Navy Blue,1,136.49,13.65,122.84,Los Angeles Branch,Cash,New,4.2
+TX-50672,2025-09-09,20:27,PROD-1004,Blouse,Topwear,XL,Black,1,47.29,0.0,47.29,Los Angeles Branch,PayPal,Returning,4.8
+TX-50673,2025-09-10,19:03,PROD-1003,Formal Shirt,Topwear,XL,Olive Green,1,43.4,0.0,43.4,Los Angeles Branch,Cash,Returning,5.0
+TX-50674,2025-09-10,17:19,PROD-1023,Socks Pack,Accessories,,Classic Matt,1,14.35,0.0,14.35,Digital Branch,Credit Card,Returning,4.0
+TX-50675,2025-09-10,09:36,PROD-1010,Shorts,Bottomwear,S,Classic Matt,1,72.37,0.0,72.37,Los Angeles Branch,Apple Pay,New,4.4
+TX-50676,2025-09-11,11:09,PROD-1016,Windbreaker,Outerwear,XL,Charcoal,1,136.49,0.0,136.49,Digital Branch,PayPal,New,4.4
+TX-50677,2025-09-11,15:14,PROD-1002,Casual Shirt,Topwear,M,Beige,3,31.87,0.0,95.61,Digital Branch,Cash,New,4.6
+TX-50678,2025-09-12,09:22,PROD-1008,Chinos,Bottomwear,XS,Navy Blue,1,65.99,6.6,59.39,Digital Branch,Credit Card,Returning,4.9
+TX-50679,2025-09-12,16:23,PROD-1018,Sports Bra,Activewear,XL,Navy Blue,1,41.35,0.0,41.35,Los Angeles Branch,Credit Card,New,3.8
+TX-50680,2025-09-12,20:17,PROD-1016,Windbreaker,Outerwear,XS,Light Blue,1,136.49,0.0,136.49,New York Branch,Cash,Returning,3.8
+TX-50681,2025-09-13,11:51,PROD-1004,Blouse,Topwear,XL,Light Blue,1,47.29,0.0,47.29,Los Angeles Branch,Cash,Returning,4.5
+TX-50682,2025-09-13,21:35,PROD-1017,Leggings,Activewear,XL,Burgundy,1,46.08,0.0,46.08,Digital Branch,PayPal,Returning,3.7
+TX-50683,2025-09-13,21:39,PROD-1010,Shorts,Bottomwear,S,Classic Matt,1,72.37,0.0,72.37,New York Branch,Cash,Returning,3.8
+TX-50684,2025-09-13,18:41,PROD-1005,Hoodie,Topwear,M,Beige,1,35.54,0.0,35.54,Los Angeles Branch,Apple Pay,Returning,3.6
+TX-50685,2025-09-13,08:38,PROD-1020,Track Jacket,Activewear,XS,Light Blue,1,55.84,0.0,55.84,New York Branch,Apple Pay,Returning,3.5
+TX-50686,2025-09-14,18:53,PROD-1017,Leggings,Activewear,XXL,Light Blue,1,46.08,0.0,46.08,New York Branch,Credit Card,New,4.2
+TX-50687,2025-09-14,12:01,PROD-1024,Baseball Cap,Accessories,,Classic Matt,1,14.71,3.68,11.03,Digital Branch,PayPal,Returning,4.4
+TX-50688,2025-09-14,12:44,PROD-1014,Blazer,Outerwear,XXL,Burgundy,1,86.48,0.0,86.48,New York Branch,Apple Pay,New,3.9
+TX-50689,2025-09-14,12:58,PROD-1004,Blouse,Topwear,XL,Burgundy,1,47.29,4.73,42.56,New York Branch,PayPal,New,3.8
+TX-50690,2025-09-14,13:00,PROD-1004,Blouse,Topwear,XXL,Light Blue,2,47.29,0.0,94.58,Los Angeles Branch,Cash,Returning,4.6
+TX-50691,2025-09-15,21:09,PROD-1019,Running Shorts,Activewear,S,Charcoal,1,54.87,10.97,43.9,Digital Branch,Apple Pay,Returning,4.6
+TX-50692,2025-09-15,18:25,PROD-1004,Blouse,Topwear,XXL,Charcoal,1,47.29,9.46,37.83,Digital Branch,Cash,Returning,4.2
+TX-50693,2025-09-16,10:47,PROD-1014,Blazer,Outerwear,L,Light Blue,1,86.48,0.0,86.48,Digital Branch,Cash,New,4.5
+TX-50694,2025-09-16,08:05,PROD-1020,Track Jacket,Activewear,M,Burgundy,2,55.84,0.0,111.68,New York Branch,Credit Card,Returning,4.9
+TX-50695,2025-09-17,16:13,PROD-1013,Denim Jacket,Outerwear,XL,Beige,1,146.99,0.0,146.99,Digital Branch,Cash,Returning,4.7
+TX-50696,2025-09-18,14:29,PROD-1023,Socks Pack,Accessories,,White,3,14.35,0.0,43.05,Digital Branch,PayPal,New,4.4
+TX-50697,2025-09-18,10:23,PROD-1003,Formal Shirt,Topwear,XS,Navy Blue,1,43.4,0.0,43.4,New York Branch,Cash,New,4.5
+TX-50698,2025-09-18,19:20,PROD-1001,T-Shirt,Topwear,XS,Black,1,40.98,0.0,40.98,Digital Branch,PayPal,New,4.9
+TX-50699,2025-09-18,17:38,PROD-1019,Running Shorts,Activewear,S,Beige,1,54.87,0.0,54.87,Digital Branch,PayPal,Returning,4.1
+TX-50700,2025-09-18,08:09,PROD-1018,Sports Bra,Activewear,XXL,Beige,1,41.35,0.0,41.35,Digital Branch,Apple Pay,New,4.3
+TX-50701,2025-09-19,20:39,PROD-1004,Blouse,Topwear,XL,Burgundy,1,47.29,9.46,37.83,Digital Branch,PayPal,New,4.5
+TX-50702,2025-09-19,18:05,PROD-1018,Sports Bra,Activewear,XL,Charcoal,1,41.35,0.0,41.35,Digital Branch,Credit Card,Returning,4.9
+TX-50703,2025-09-20,15:42,PROD-1002,Casual Shirt,Topwear,XS,Navy Blue,1,31.87,0.0,31.87,Digital Branch,Credit Card,Returning,4.7
+TX-50704,2025-09-20,15:38,PROD-1005,Hoodie,Topwear,S,Navy Blue,1,35.54,0.0,35.54,New York Branch,Credit Card,New,3.6
+TX-50705,2025-09-20,14:17,PROD-1007,Jeans,Bottomwear,L,Beige,1,41.05,0.0,41.05,Digital Branch,Credit Card,Returning,3.7
+TX-50706,2025-09-20,20:32,PROD-1004,Blouse,Topwear,L,Olive Green,1,47.29,0.0,47.29,Digital Branch,Apple Pay,New,4.0
+TX-50707,2025-09-21,13:27,PROD-1013,Denim Jacket,Outerwear,L,Light Blue,1,146.99,0.0,146.99,New York Branch,Apple Pay,New,4.6
+TX-50708,2025-09-21,12:43,PROD-1020,Track Jacket,Activewear,XXL,White,1,55.84,0.0,55.84,Digital Branch,Credit Card,Returning,4.4
+TX-50709,2025-09-21,17:31,PROD-1005,Hoodie,Topwear,XL,Olive Green,1,35.54,0.0,35.54,Los Angeles Branch,Apple Pay,Returning,3.9
+TX-50710,2025-09-22,18:19,PROD-1022,Beanie,Accessories,,Olive Green,3,16.86,0.0,50.58,Digital Branch,Credit Card,New,3.7
+TX-50711,2025-09-23,11:25,PROD-1001,T-Shirt,Topwear,XS,White,1,40.98,0.0,40.98,Los Angeles Branch,Apple Pay,Returning,4.5
+TX-50712,2025-09-23,08:00,PROD-1010,Shorts,Bottomwear,M,White,1,72.37,0.0,72.37,Los Angeles Branch,PayPal,Returning,4.5
+TX-50713,2025-09-23,12:13,PROD-1001,T-Shirt,Topwear,M,Navy Blue,2,40.98,0.0,81.96,New York Branch,Credit Card,New,4.9
+TX-50714,2025-09-23,10:48,PROD-1012,Joggers,Bottomwear,XXL,Beige,1,53.6,10.72,42.88,New York Branch,Apple Pay,Returning,4.3
+TX-50715,2025-09-23,12:20,PROD-1015,Winter Coat,Outerwear,M,Beige,1,139.31,34.83,104.48,New York Branch,Credit Card,New,4.2
+TX-50716,2025-09-24,08:31,PROD-1014,Blazer,Outerwear,L,Olive Green,2,86.48,17.3,155.66,New York Branch,Cash,New,3.6
+TX-50717,2025-09-24,14:11,PROD-1015,Winter Coat,Outerwear,XXL,White,1,139.31,0.0,139.31,Digital Branch,Cash,Returning,3.6
+TX-50718,2025-09-25,14:34,PROD-1014,Blazer,Outerwear,XXL,Light Blue,1,86.48,0.0,86.48,New York Branch,Cash,New,4.1
+TX-50719,2025-09-25,11:32,PROD-1021,Leather Belt,Accessories,,Charcoal,1,24.97,0.0,24.97,Digital Branch,Cash,Returning,4.0
+TX-50720,2025-09-25,21:42,PROD-1022,Beanie,Accessories,,White,1,16.86,0.0,16.86,Digital Branch,PayPal,New,3.9
+TX-50721,2025-09-25,13:04,PROD-1016,Windbreaker,Outerwear,XL,Classic Matt,1,136.49,0.0,136.49,Digital Branch,Cash,Returning,3.6
+TX-50722,2025-09-26,21:47,PROD-1002,Casual Shirt,Topwear,XL,Olive Green,1,31.87,0.0,31.87,New York Branch,PayPal,New,4.9
+TX-50723,2025-09-26,14:01,PROD-1010,Shorts,Bottomwear,S,Olive Green,1,72.37,18.09,54.28,New York Branch,PayPal,Returning,4.8
+TX-50724,2025-09-26,09:55,PROD-1017,Leggings,Activewear,M,Navy Blue,1,46.08,0.0,46.08,Digital Branch,Apple Pay,Returning,4.4
+TX-50725,2025-09-27,17:27,PROD-1009,Formal Trousers,Bottomwear,XL,Beige,1,48.81,0.0,48.81,Digital Branch,PayPal,Returning,4.9
+TX-50726,2025-09-27,14:45,PROD-1018,Sports Bra,Activewear,XL,Light Blue,1,41.35,0.0,41.35,Digital Branch,Credit Card,Returning,5.0
+TX-50727,2025-09-29,14:18,PROD-1014,Blazer,Outerwear,M,Navy Blue,1,86.48,8.65,77.83,Digital Branch,Apple Pay,Returning,4.5
+TX-50728,2025-09-29,14:01,PROD-1010,Shorts,Bottomwear,XL,Beige,1,72.37,18.09,54.28,Digital Branch,PayPal,Returning,3.9
+TX-50729,2025-09-29,10:51,PROD-1012,Joggers,Bottomwear,M,Burgundy,1,53.6,0.0,53.6,Digital Branch,Credit Card,Returning,3.6
+TX-50730,2025-09-29,15:53,PROD-1008,Chinos,Bottomwear,XS,Classic Matt,1,65.99,0.0,65.99,Digital Branch,Credit Card,Returning,4.6
+TX-50731,2025-09-30,13:05,PROD-1007,Jeans,Bottomwear,XXL,Beige,1,41.05,0.0,41.05,Digital Branch,Cash,Returning,4.2
+TX-50732,2025-09-30,21:06,PROD-1006,Sweater,Topwear,M,Black,2,30.46,0.0,60.92,Digital Branch,Credit Card,Returning,4.5
+TX-50733,2025-09-30,14:37,PROD-1009,Formal Trousers,Bottomwear,S,Burgundy,1,48.81,0.0,48.81,Los Angeles Branch,Credit Card,Returning,4.9
+TX-50734,2025-09-30,16:05,PROD-1008,Chinos,Bottomwear,XXL,Burgundy,1,65.99,0.0,65.99,New York Branch,Cash,New,3.8
+TX-50735,2025-09-30,21:19,PROD-1018,Sports Bra,Activewear,XS,Burgundy,1,41.35,0.0,41.35,Los Angeles Branch,Credit Card,Returning,4.4
+TX-50736,2025-10-01,13:14,PROD-1001,T-Shirt,Topwear,L,Beige,1,40.98,0.0,40.98,Los Angeles Branch,Cash,New,4.5
+TX-50737,2025-10-01,20:10,PROD-1001,T-Shirt,Topwear,XS,Navy Blue,1,40.98,8.2,32.78,Digital Branch,PayPal,New,4.2
+TX-50738,2025-10-01,16:40,PROD-1010,Shorts,Bottomwear,XS,Burgundy,1,72.37,7.24,65.13,Digital Branch,Credit Card,New,3.6
+TX-50739,2025-10-01,16:32,PROD-1007,Jeans,Bottomwear,XS,Olive Green,1,41.05,0.0,41.05,New York Branch,Credit Card,Returning,4.0
+TX-50740,2025-10-01,20:22,PROD-1019,Running Shorts,Activewear,M,White,1,54.87,0.0,54.87,New York Branch,Apple Pay,Returning,4.0
+TX-50741,2025-10-03,19:52,PROD-1015,Winter Coat,Outerwear,XL,White,1,139.31,0.0,139.31,Digital Branch,Apple Pay,New,4.5
+TX-50742,2025-10-03,21:09,PROD-1013,Denim Jacket,Outerwear,S,Light Blue,1,146.99,0.0,146.99,Digital Branch,Credit Card,Returning,4.8
+TX-50743,2025-10-03,09:09,PROD-1009,Formal Trousers,Bottomwear,XXL,Light Blue,1,48.81,12.2,36.61,New York Branch,PayPal,New,4.0
+TX-50744,2025-10-03,11:11,PROD-1003,Formal Shirt,Topwear,XL,White,1,43.4,0.0,43.4,Digital Branch,Credit Card,New,4.5
+TX-50745,2025-10-04,10:48,PROD-1011,Skirts,Bottomwear,L,Classic Matt,1,72.22,0.0,72.22,Digital Branch,PayPal,Returning,3.9
+TX-50746,2025-10-04,18:04,PROD-1019,Running Shorts,Activewear,S,Charcoal,1,54.87,0.0,54.87,Digital Branch,Credit Card,Returning,4.9
+TX-50747,2025-10-04,20:40,PROD-1017,Leggings,Activewear,L,Classic Matt,1,46.08,0.0,46.08,Los Angeles Branch,Credit Card,New,4.7
+TX-50748,2025-10-04,15:48,PROD-1009,Formal Trousers,Bottomwear,L,Light Blue,1,48.81,0.0,48.81,New York Branch,Cash,Returning,4.3
+TX-50749,2025-10-04,20:37,PROD-1021,Leather Belt,Accessories,,Charcoal,1,24.97,0.0,24.97,Digital Branch,Credit Card,New,4.2
+TX-50750,2025-10-04,18:59,PROD-1009,Formal Trousers,Bottomwear,M,Charcoal,1,48.81,12.2,36.61,Digital Branch,PayPal,New,4.0
+TX-50751,2025-10-05,17:41,PROD-1019,Running Shorts,Activewear,XL,Black,1,54.87,0.0,54.87,Digital Branch,Credit Card,Returning,4.0
+TX-50752,2025-10-06,17:20,PROD-1012,Joggers,Bottomwear,XXL,Olive Green,1,53.6,0.0,53.6,New York Branch,Credit Card,Returning,5.0
+TX-50753,2025-10-06,18:20,PROD-1014,Blazer,Outerwear,S,Charcoal,1,86.48,0.0,86.48,Digital Branch,Credit Card,Returning,4.1
+TX-50754,2025-10-06,15:04,PROD-1017,Leggings,Activewear,S,Beige,1,46.08,0.0,46.08,New York Branch,Credit Card,New,4.3
+TX-50755,2025-10-07,15:40,PROD-1008,Chinos,Bottomwear,XS,Navy Blue,2,65.99,32.99,98.99,Los Angeles Branch,Credit Card,Returning,5.0
+TX-50756,2025-10-09,20:17,PROD-1013,Denim Jacket,Outerwear,M,Light Blue,1,146.99,0.0,146.99,Digital Branch,Apple Pay,Returning,4.5
+TX-50757,2025-10-09,08:22,PROD-1011,Skirts,Bottomwear,L,Olive Green,1,72.22,0.0,72.22,Los Angeles Branch,PayPal,Returning,4.3
+TX-50758,2025-10-09,09:19,PROD-1002,Casual Shirt,Topwear,XXL,Black,1,31.87,0.0,31.87,Digital Branch,Apple Pay,Returning,4.1
+TX-50759,2025-10-09,15:02,PROD-1016,Windbreaker,Outerwear,XS,Black,1,136.49,13.65,122.84,New York Branch,Credit Card,Returning,3.8
+TX-50760,2025-10-09,13:53,PROD-1016,Windbreaker,Outerwear,XXL,Light Blue,1,136.49,0.0,136.49,Digital Branch,Cash,Returning,4.0
+TX-50761,2025-10-09,09:41,PROD-1006,Sweater,Topwear,XL,Charcoal,2,30.46,0.0,60.92,New York Branch,PayPal,Returning,4.6
+TX-50762,2025-10-09,21:05,PROD-1012,Joggers,Bottomwear,XXL,White,1,53.6,0.0,53.6,New York Branch,Credit Card,Returning,4.4
+TX-50763,2025-10-10,17:32,PROD-1009,Formal Trousers,Bottomwear,XL,Light Blue,1,48.81,0.0,48.81,Los Angeles Branch,Cash,New,4.6
+TX-50764,2025-10-11,15:37,PROD-1006,Sweater,Topwear,S,Beige,3,30.46,9.14,82.24,Digital Branch,PayPal,New,3.8
+TX-50765,2025-10-11,20:47,PROD-1010,Shorts,Bottomwear,S,White,1,72.37,0.0,72.37,New York Branch,Apple Pay,New,4.3
+TX-50766,2025-10-13,08:28,PROD-1001,T-Shirt,Topwear,S,Olive Green,1,40.98,10.24,30.74,Digital Branch,Cash,Returning,4.9
+TX-50767,2025-10-13,20:36,PROD-1021,Leather Belt,Accessories,,Classic Matt,3,24.97,0.0,74.91,New York Branch,Apple Pay,Returning,4.2
+TX-50768,2025-10-13,11:20,PROD-1002,Casual Shirt,Topwear,M,Black,3,31.87,0.0,95.61,Los Angeles Branch,Credit Card,New,4.5
+TX-50769,2025-10-13,15:32,PROD-1024,Baseball Cap,Accessories,,Black,1,14.71,0.0,14.71,Digital Branch,Apple Pay,Returning,3.7
+TX-50770,2025-10-14,08:28,PROD-1002,Casual Shirt,Topwear,M,Burgundy,1,31.87,0.0,31.87,New York Branch,Credit Card,New,5.0
+TX-50771,2025-10-15,20:57,PROD-1019,Running Shorts,Activewear,L,Black,1,54.87,0.0,54.87,New York Branch,Apple Pay,Returning,4.4
+TX-50772,2025-10-16,13:45,PROD-1010,Shorts,Bottomwear,S,White,1,72.37,0.0,72.37,New York Branch,Cash,Returning,3.9
+TX-50773,2025-10-16,16:41,PROD-1001,T-Shirt,Topwear,L,Navy Blue,1,40.98,0.0,40.98,New York Branch,Cash,Returning,3.7
+TX-50774,2025-10-16,08:15,PROD-1008,Chinos,Bottomwear,XXL,Burgundy,1,65.99,0.0,65.99,New York Branch,Credit Card,Returning,4.3
+TX-50775,2025-10-17,15:28,PROD-1015,Winter Coat,Outerwear,L,Olive Green,1,139.31,0.0,139.31,New York Branch,PayPal,Returning,4.3
+TX-50776,2025-10-17,16:39,PROD-1024,Baseball Cap,Accessories,,Beige,1,14.71,1.47,13.24,Los Angeles Branch,Apple Pay,Returning,3.6
+TX-50777,2025-10-18,13:23,PROD-1004,Blouse,Topwear,XXL,Black,1,47.29,0.0,47.29,Digital Branch,Cash,New,5.0
+TX-50778,2025-10-18,12:24,PROD-1016,Windbreaker,Outerwear,XS,Olive Green,1,136.49,0.0,136.49,Digital Branch,PayPal,Returning,4.9
+TX-50779,2025-10-18,20:21,PROD-1002,Casual Shirt,Topwear,S,Navy Blue,3,31.87,0.0,95.61,Digital Branch,Cash,New,4.2
+TX-50780,2025-10-18,17:03,PROD-1002,Casual Shirt,Topwear,XXL,Navy Blue,1,31.87,0.0,31.87,Digital Branch,Credit Card,Returning,3.7
+TX-50781,2025-10-18,18:41,PROD-1002,Casual Shirt,Topwear,XL,Navy Blue,1,31.87,0.0,31.87,New York Branch,Credit Card,Returning,4.7
+TX-50782,2025-10-18,09:21,PROD-1003,Formal Shirt,Topwear,XXL,White,1,43.4,10.85,32.55,New York Branch,PayPal,Returning,4.2
+TX-50783,2025-10-18,16:43,PROD-1017,Leggings,Activewear,L,Beige,1,46.08,0.0,46.08,Los Angeles Branch,Apple Pay,Returning,4.6
+TX-50784,2025-10-18,12:16,PROD-1002,Casual Shirt,Topwear,L,Light Blue,1,31.87,7.97,23.9,Digital Branch,Apple Pay,New,4.3
+TX-50785,2025-10-18,21:42,PROD-1002,Casual Shirt,Topwear,XXL,Burgundy,3,31.87,0.0,95.61,Los Angeles Branch,Apple Pay,Returning,3.9
+TX-50786,2025-10-19,17:55,PROD-1015,Winter Coat,Outerwear,M,Navy Blue,1,139.31,0.0,139.31,Digital Branch,Cash,New,4.8
+TX-50787,2025-10-19,13:05,PROD-1020,Track Jacket,Activewear,S,Black,1,55.84,0.0,55.84,Digital Branch,Cash,Returning,5.0
+TX-50788,2025-10-19,18:09,PROD-1016,Windbreaker,Outerwear,L,Beige,1,136.49,0.0,136.49,Los Angeles Branch,Cash,New,3.9
+TX-50789,2025-10-19,13:19,PROD-1017,Leggings,Activewear,S,Beige,1,46.08,0.0,46.08,New York Branch,Credit Card,Returning,4.3
+TX-50790,2025-10-19,19:42,PROD-1008,Chinos,Bottomwear,XL,Black,1,65.99,0.0,65.99,Los Angeles Branch,Apple Pay,New,4.1
+TX-50791,2025-10-19,10:38,PROD-1002,Casual Shirt,Topwear,S,Charcoal,1,31.87,0.0,31.87,Digital Branch,PayPal,Returning,4.9
+TX-50792,2025-10-19,09:19,PROD-1005,Hoodie,Topwear,XS,Classic Matt,2,35.54,0.0,71.08,Digital Branch,Credit Card,Returning,4.3
+TX-50793,2025-10-19,14:41,PROD-1022,Beanie,Accessories,,Beige,1,16.86,0.0,16.86,Digital Branch,Cash,Returning,4.8
+TX-50794,2025-10-19,13:52,PROD-1006,Sweater,Topwear,XXL,Burgundy,1,30.46,0.0,30.46,Digital Branch,Apple Pay,New,4.8
+TX-50795,2025-10-20,18:44,PROD-1021,Leather Belt,Accessories,,Classic Matt,1,24.97,0.0,24.97,New York Branch,Credit Card,Returning,3.9
+TX-50796,2025-10-20,19:43,PROD-1012,Joggers,Bottomwear,XL,White,1,53.6,5.36,48.24,Digital Branch,Cash,New,4.7
+TX-50797,2025-10-20,16:05,PROD-1020,Track Jacket,Activewear,XL,Light Blue,1,55.84,0.0,55.84,Digital Branch,Credit Card,Returning,4.1
+TX-50798,2025-10-20,18:27,PROD-1021,Leather Belt,Accessories,,Burgundy,1,24.97,0.0,24.97,Los Angeles Branch,Credit Card,New,4.9
+TX-50799,2025-10-20,13:01,PROD-1019,Running Shorts,Activewear,S,Beige,1,54.87,0.0,54.87,New York Branch,Credit Card,New,4.3
+TX-50800,2025-10-20,12:11,PROD-1024,Baseball Cap,Accessories,,Black,3,14.71,0.0,44.13,New York Branch,Cash,New,4.7
+TX-50801,2025-10-21,13:49,PROD-1009,Formal Trousers,Bottomwear,XXL,Navy Blue,1,48.81,0.0,48.81,Digital Branch,PayPal,New,3.9
+TX-50802,2025-10-21,11:14,PROD-1001,T-Shirt,Topwear,XXL,Charcoal,1,40.98,0.0,40.98,Digital Branch,Cash,New,3.9
+TX-50803,2025-10-21,10:04,PROD-1015,Winter Coat,Outerwear,L,White,1,139.31,27.86,111.45,Digital Branch,Credit Card,Returning,4.4
+TX-50804,2025-10-22,21:50,PROD-1008,Chinos,Bottomwear,L,Charcoal,1,65.99,0.0,65.99,Digital Branch,Apple Pay,New,5.0
+TX-50805,2025-10-23,16:49,PROD-1015,Winter Coat,Outerwear,S,Classic Matt,1,139.31,0.0,139.31,Los Angeles Branch,Cash,Returning,4.2
+TX-50806,2025-10-23,21:47,PROD-1005,Hoodie,Topwear,XL,Black,2,35.54,0.0,71.08,Digital Branch,Apple Pay,New,3.7
+TX-50807,2025-10-24,16:02,PROD-1019,Running Shorts,Activewear,XXL,Classic Matt,1,54.87,0.0,54.87,Digital Branch,PayPal,Returning,4.3
+TX-50808,2025-10-25,13:56,PROD-1021,Leather Belt,Accessories,,Black,2,24.97,0.0,49.94,Digital Branch,Apple Pay,New,4.0
+TX-50809,2025-10-25,17:08,PROD-1023,Socks Pack,Accessories,,Beige,1,14.35,0.0,14.35,Digital Branch,PayPal,New,4.3
+TX-50810,2025-10-25,14:09,PROD-1016,Windbreaker,Outerwear,M,Olive Green,1,136.49,0.0,136.49,Digital Branch,Apple Pay,Returning,4.3
+TX-50811,2025-10-26,10:53,PROD-1018,Sports Bra,Activewear,L,Navy Blue,1,41.35,0.0,41.35,Digital Branch,Apple Pay,New,4.2
+TX-50812,2025-10-26,20:39,PROD-1007,Jeans,Bottomwear,L,Olive Green,1,41.05,0.0,41.05,Digital Branch,Credit Card,New,4.0
+TX-50813,2025-10-27,10:46,PROD-1019,Running Shorts,Activewear,M,Burgundy,1,54.87,0.0,54.87,Digital Branch,PayPal,Returning,3.8
+TX-50814,2025-10-27,08:26,PROD-1016,Windbreaker,Outerwear,L,Burgundy,1,136.49,0.0,136.49,Digital Branch,PayPal,New,4.5
+TX-50815,2025-10-27,18:46,PROD-1008,Chinos,Bottomwear,XS,Navy Blue,1,65.99,0.0,65.99,Digital Branch,PayPal,Returning,4.4
+TX-50816,2025-10-27,15:39,PROD-1016,Windbreaker,Outerwear,L,Black,1,136.49,0.0,136.49,Digital Branch,PayPal,New,3.9
+TX-50817,2025-10-27,20:47,PROD-1004,Blouse,Topwear,XS,Navy Blue,1,47.29,0.0,47.29,Digital Branch,Credit Card,Returning,4.7
+TX-50818,2025-10-28,15:14,PROD-1023,Socks Pack,Accessories,,Navy Blue,2,14.35,0.0,28.7,Los Angeles Branch,Credit Card,New,3.6
+TX-50819,2025-10-29,11:19,PROD-1023,Socks Pack,Accessories,,Olive Green,2,14.35,0.0,28.7,Digital Branch,PayPal,Returning,4.6
+TX-50820,2025-10-29,20:30,PROD-1017,Leggings,Activewear,L,Navy Blue,1,46.08,0.0,46.08,Digital Branch,Cash,Returning,4.6
+TX-50821,2025-10-29,21:12,PROD-1024,Baseball Cap,Accessories,,Charcoal,1,14.71,0.0,14.71,Digital Branch,Cash,New,4.7
+TX-50822,2025-10-30,18:36,PROD-1003,Formal Shirt,Topwear,XS,White,1,43.4,0.0,43.4,New York Branch,Credit Card,Returning,4.1
+TX-50823,2025-10-31,15:49,PROD-1018,Sports Bra,Activewear,S,Classic Matt,1,41.35,0.0,41.35,Digital Branch,Apple Pay,New,4.5
+TX-50824,2025-10-31,20:24,PROD-1009,Formal Trousers,Bottomwear,S,Olive Green,1,48.81,9.76,39.05,New York Branch,Cash,Returning,4.7
+TX-50825,2025-11-01,16:26,PROD-1021,Leather Belt,Accessories,,Black,2,24.97,0.0,49.94,Los Angeles Branch,Cash,Returning,5.0
+TX-50826,2025-11-01,21:12,PROD-1005,Hoodie,Topwear,L,Beige,2,35.54,0.0,71.08,Digital Branch,PayPal,New,4.2
+TX-50827,2025-11-02,17:08,PROD-1017,Leggings,Activewear,S,Olive Green,1,46.08,4.61,41.47,New York Branch,PayPal,Returning,3.6
+TX-50828,2025-11-03,12:03,PROD-1017,Leggings,Activewear,XXL,Light Blue,1,46.08,0.0,46.08,Digital Branch,Apple Pay,New,4.3
+TX-50829,2025-11-03,15:55,PROD-1016,Windbreaker,Outerwear,XL,Burgundy,1,136.49,0.0,136.49,Digital Branch,Credit Card,Returning,4.4
+TX-50830,2025-11-04,16:59,PROD-1020,Track Jacket,Activewear,XS,Beige,1,55.84,0.0,55.84,Digital Branch,Credit Card,Returning,4.8
+TX-50831,2025-11-04,19:54,PROD-1007,Jeans,Bottomwear,XXL,Charcoal,1,41.05,0.0,41.05,Digital Branch,PayPal,New,4.8
+TX-50832,2025-11-05,21:07,PROD-1013,Denim Jacket,Outerwear,L,White,1,146.99,0.0,146.99,Digital Branch,Credit Card,New,4.2
+TX-50833,2025-11-05,09:48,PROD-1013,Denim Jacket,Outerwear,XL,Beige,1,146.99,0.0,146.99,Digital Branch,Credit Card,New,4.3
+TX-50834,2025-11-06,12:28,PROD-1023,Socks Pack,Accessories,,Charcoal,1,14.35,0.0,14.35,Los Angeles Branch,Apple Pay,Returning,4.2
+TX-50835,2025-11-06,16:09,PROD-1019,Running Shorts,Activewear,XL,Navy Blue,1,54.87,0.0,54.87,Digital Branch,Apple Pay,Returning,4.6
+TX-50836,2025-11-06,14:05,PROD-1011,Skirts,Bottomwear,XS,Black,1,72.22,0.0,72.22,Los Angeles Branch,PayPal,Returning,4.1
+TX-50837,2025-11-06,11:52,PROD-1009,Formal Trousers,Bottomwear,L,White,1,48.81,4.88,43.93,Digital Branch,PayPal,Returning,4.5
+TX-50838,2025-11-07,13:59,PROD-1011,Skirts,Bottomwear,XL,Burgundy,1,72.22,0.0,72.22,Digital Branch,Apple Pay,Returning,3.7
+TX-50839,2025-11-07,14:03,PROD-1023,Socks Pack,Accessories,,White,1,14.35,0.0,14.35,Digital Branch,Credit Card,Returning,4.2
+TX-50840,2025-11-07,16:23,PROD-1004,Blouse,Topwear,L,Navy Blue,3,47.29,0.0,141.87,Digital Branch,Credit Card,Returning,5.0
+TX-50841,2025-11-08,14:05,PROD-1023,Socks Pack,Accessories,,Classic Matt,1,14.35,0.0,14.35,Los Angeles Branch,Cash,Returning,4.0
+TX-50842,2025-11-08,11:01,PROD-1022,Beanie,Accessories,,Beige,1,16.86,4.21,12.65,Los Angeles Branch,Apple Pay,New,4.5
+TX-50843,2025-11-09,09:53,PROD-1020,Track Jacket,Activewear,XL,White,1,55.84,13.96,41.88,Digital Branch,PayPal,Returning,4.5
+TX-50844,2025-11-10,18:21,PROD-1020,Track Jacket,Activewear,XL,Charcoal,1,55.84,0.0,55.84,New York Branch,PayPal,Returning,4.8
+TX-50845,2025-11-11,10:08,PROD-1021,Leather Belt,Accessories,,Charcoal,2,24.97,0.0,49.94,Digital Branch,Apple Pay,New,4.8
+TX-50846,2025-11-11,12:58,PROD-1007,Jeans,Bottomwear,XL,Beige,1,41.05,4.1,36.95,New York Branch,Apple Pay,Returning,4.8
+TX-50847,2025-11-11,15:44,PROD-1012,Joggers,Bottomwear,XL,Classic Matt,1,53.6,0.0,53.6,Digital Branch,Apple Pay,New,4.1
+TX-50848,2025-11-11,10:48,PROD-1019,Running Shorts,Activewear,XL,Beige,1,54.87,0.0,54.87,New York Branch,PayPal,Returning,4.0
+TX-50849,2025-11-11,15:28,PROD-1018,Sports Bra,Activewear,XL,White,1,41.35,0.0,41.35,New York Branch,PayPal,Returning,4.6
+TX-50850,2025-11-12,08:57,PROD-1012,Joggers,Bottomwear,M,Burgundy,1,53.6,5.36,48.24,Digital Branch,Credit Card,Returning,4.6
+TX-50851,2025-11-12,08:16,PROD-1019,Running Shorts,Activewear,XL,Classic Matt,1,54.87,5.49,49.38,Digital Branch,Apple Pay,Returning,4.8
+TX-50852,2025-11-13,21:09,PROD-1015,Winter Coat,Outerwear,XXL,Charcoal,1,139.31,0.0,139.31,Digital Branch,PayPal,New,3.6
+TX-50853,2025-11-13,19:38,PROD-1006,Sweater,Topwear,M,Light Blue,1,30.46,0.0,30.46,New York Branch,PayPal,New,3.6
+TX-50854,2025-11-13,14:07,PROD-1002,Casual Shirt,Topwear,M,White,1,31.87,0.0,31.87,Digital Branch,Cash,New,4.4
+TX-50855,2025-11-13,12:15,PROD-1005,Hoodie,Topwear,S,Burgundy,1,35.54,0.0,35.54,New York Branch,Cash,New,4.9
+TX-50856,2025-11-13,09:03,PROD-1024,Baseball Cap,Accessories,,Burgundy,1,14.71,0.0,14.71,New York Branch,Credit Card,New,5.0
+TX-50857,2025-11-14,14:40,PROD-1012,Joggers,Bottomwear,M,Classic Matt,1,53.6,0.0,53.6,Digital Branch,PayPal,Returning,4.6
+TX-50858,2025-11-14,17:29,PROD-1015,Winter Coat,Outerwear,S,Navy Blue,1,139.31,13.93,125.38,Los Angeles Branch,Cash,Returning,4.2
+TX-50859,2025-11-15,09:53,PROD-1020,Track Jacket,Activewear,XS,Light Blue,1,55.84,0.0,55.84,Los Angeles Branch,Credit Card,New,3.6
+TX-50860,2025-11-16,15:38,PROD-1023,Socks Pack,Accessories,,Charcoal,1,14.35,0.0,14.35,New York Branch,PayPal,Returning,4.5
+TX-50861,2025-11-16,08:40,PROD-1020,Track Jacket,Activewear,XXL,Beige,1,55.84,0.0,55.84,Digital Branch,PayPal,Returning,4.8
+TX-50862,2025-11-17,17:15,PROD-1010,Shorts,Bottomwear,L,Classic Matt,1,72.37,0.0,72.37,Digital Branch,PayPal,Returning,4.2
+TX-50863,2025-11-17,10:18,PROD-1018,Sports Bra,Activewear,XL,Navy Blue,1,41.35,0.0,41.35,Digital Branch,Apple Pay,Returning,4.5
+TX-50864,2025-11-17,08:39,PROD-1009,Formal Trousers,Bottomwear,XS,Burgundy,2,48.81,0.0,97.62,New York Branch,PayPal,New,4.9
+TX-50865,2025-11-17,11:36,PROD-1007,Jeans,Bottomwear,XL,Classic Matt,1,41.05,0.0,41.05,New York Branch,PayPal,New,3.6
+TX-50866,2025-11-17,10:42,PROD-1011,Skirts,Bottomwear,XS,Burgundy,1,72.22,0.0,72.22,Digital Branch,Apple Pay,New,4.7
+TX-50867,2025-11-17,09:33,PROD-1024,Baseball Cap,Accessories,,Classic Matt,1,14.71,0.0,14.71,Los Angeles Branch,PayPal,New,3.9
+TX-50868,2025-11-17,09:33,PROD-1003,Formal Shirt,Topwear,XS,White,2,43.4,0.0,86.8,Digital Branch,PayPal,Returning,4.1
+TX-50869,2025-11-18,16:50,PROD-1016,Windbreaker,Outerwear,XL,Beige,1,136.49,0.0,136.49,Los Angeles Branch,Apple Pay,New,3.7
+TX-50870,2025-11-18,16:01,PROD-1010,Shorts,Bottomwear,XL,Olive Green,1,72.37,0.0,72.37,New York Branch,Cash,Returning,4.3
+TX-50871,2025-11-18,21:30,PROD-1005,Hoodie,Topwear,M,Charcoal,3,35.54,0.0,106.62,Digital Branch,Credit Card,New,4.3
+TX-50872,2025-11-18,18:24,PROD-1023,Socks Pack,Accessories,,Light Blue,2,14.35,0.0,28.7,New York Branch,Cash,New,4.7
+TX-50873,2025-11-19,12:47,PROD-1019,Running Shorts,Activewear,XXL,Classic Matt,1,54.87,0.0,54.87,New York Branch,PayPal,Returning,3.8
+TX-50874,2025-11-19,13:50,PROD-1004,Blouse,Topwear,XXL,Beige,1,47.29,0.0,47.29,Los Angeles Branch,Apple Pay,New,3.6
+TX-50875,2025-11-19,13:15,PROD-1001,T-Shirt,Topwear,L,Charcoal,1,40.98,0.0,40.98,Los Angeles Branch,PayPal,Returning,4.8
+TX-50876,2025-11-19,18:40,PROD-1007,Jeans,Bottomwear,XS,Burgundy,1,41.05,0.0,41.05,Digital Branch,Credit Card,Returning,4.4
+TX-50877,2025-11-20,20:37,PROD-1019,Running Shorts,Activewear,XS,Olive Green,2,54.87,0.0,109.74,Los Angeles Branch,PayPal,New,3.9
+TX-50878,2025-11-20,20:21,PROD-1015,Winter Coat,Outerwear,S,Classic Matt,1,139.31,34.83,104.48,New York Branch,Cash,New,4.9
+TX-50879,2025-11-21,08:22,PROD-1001,T-Shirt,Topwear,XXL,White,1,40.98,0.0,40.98,Digital Branch,Apple Pay,New,3.7
+TX-50880,2025-11-21,13:52,PROD-1010,Shorts,Bottomwear,XL,Light Blue,1,72.37,7.24,65.13,Digital Branch,PayPal,Returning,4.2
+TX-50881,2025-11-22,10:53,PROD-1001,T-Shirt,Topwear,S,White,1,40.98,0.0,40.98,Digital Branch,Credit Card,New,3.9
+TX-50882,2025-11-22,18:29,PROD-1015,Winter Coat,Outerwear,XXL,Charcoal,1,139.31,13.93,125.38,Los Angeles Branch,Cash,New,3.9
+TX-50883,2025-11-22,15:40,PROD-1019,Running Shorts,Activewear,XL,Burgundy,1,54.87,0.0,54.87,Los Angeles Branch,Cash,Returning,3.5
+TX-50884,2025-11-22,20:08,PROD-1012,Joggers,Bottomwear,M,Navy Blue,1,53.6,0.0,53.6,Digital Branch,PayPal,Returning,4.7
+TX-50885,2025-11-23,19:49,PROD-1019,Running Shorts,Activewear,XXL,Olive Green,1,54.87,0.0,54.87,Digital Branch,PayPal,Returning,4.9
+TX-50886,2025-11-23,08:18,PROD-1024,Baseball Cap,Accessories,,Charcoal,1,14.71,0.0,14.71,New York Branch,PayPal,New,4.5
+TX-50887,2025-11-23,08:50,PROD-1018,Sports Bra,Activewear,XL,Burgundy,1,41.35,4.14,37.21,Los Angeles Branch,Cash,New,3.7
+TX-50888,2025-11-24,08:20,PROD-1009,Formal Trousers,Bottomwear,S,Burgundy,1,48.81,0.0,48.81,New York Branch,PayPal,New,4.2
+TX-50889,2025-11-24,12:32,PROD-1002,Casual Shirt,Topwear,XL,Olive Green,2,31.87,0.0,63.74,Los Angeles Branch,Credit Card,Returning,4.0
+TX-50890,2025-11-24,21:34,PROD-1013,Denim Jacket,Outerwear,XL,Burgundy,1,146.99,0.0,146.99,Digital Branch,PayPal,Returning,4.4
+TX-50891,2025-11-25,12:02,PROD-1022,Beanie,Accessories,,Black,2,16.86,0.0,33.72,Digital Branch,Apple Pay,New,4.5
+TX-50892,2025-11-25,18:12,PROD-1003,Formal Shirt,Topwear,L,Beige,1,43.4,0.0,43.4,New York Branch,PayPal,Returning,4.1
+TX-50893,2025-11-26,13:55,PROD-1011,Skirts,Bottomwear,XXL,Navy Blue,1,72.22,0.0,72.22,Digital Branch,Cash,Returning,3.9
+TX-50894,2025-11-27,08:55,PROD-1015,Winter Coat,Outerwear,XXL,White,1,139.31,0.0,139.31,New York Branch,Cash,Returning,4.8
+TX-50895,2025-11-27,13:17,PROD-1011,Skirts,Bottomwear,XL,White,2,72.22,0.0,144.44,Digital Branch,Apple Pay,New,3.8
+TX-50896,2025-11-27,20:23,PROD-1005,Hoodie,Topwear,XS,Classic Matt,1,35.54,0.0,35.54,New York Branch,Credit Card,New,4.1
+TX-50897,2025-11-27,14:47,PROD-1002,Casual Shirt,Topwear,L,Charcoal,1,31.87,0.0,31.87,New York Branch,Credit Card,Returning,4.2
+TX-50898,2025-11-27,14:21,PROD-1017,Leggings,Activewear,L,Olive Green,1,46.08,0.0,46.08,Los Angeles Branch,Cash,Returning,3.9
+TX-50899,2025-11-27,15:44,PROD-1013,Denim Jacket,Outerwear,S,Burgundy,1,146.99,0.0,146.99,New York Branch,Apple Pay,New,4.4
+TX-50900,2025-11-27,13:59,PROD-1005,Hoodie,Topwear,S,Beige,1,35.54,0.0,35.54,Los Angeles Branch,Cash,Returning,4.4
+TX-50901,2025-11-28,16:17,PROD-1005,Hoodie,Topwear,XXL,Beige,1,35.54,0.0,35.54,Digital Branch,Cash,Returning,5.0
+TX-50902,2025-11-28,09:46,PROD-1022,Beanie,Accessories,,Navy Blue,3,16.86,0.0,50.58,Digital Branch,Apple Pay,Returning,3.9
+TX-50903,2025-11-28,09:27,PROD-1006,Sweater,Topwear,S,Black,1,30.46,0.0,30.46,Los Angeles Branch,Apple Pay,Returning,5.0
+TX-50904,2025-11-28,21:11,PROD-1012,Joggers,Bottomwear,XL,Black,1,53.6,5.36,48.24,Digital Branch,Cash,Returning,4.5
+TX-50905,2025-11-28,12:20,PROD-1004,Blouse,Topwear,XXL,Navy Blue,1,47.29,0.0,47.29,New York Branch,Apple Pay,Returning,3.9
+TX-50906,2025-11-29,09:20,PROD-1005,Hoodie,Topwear,S,Black,1,35.54,0.0,35.54,Digital Branch,Cash,Returning,4.3
+TX-50907,2025-11-29,12:19,PROD-1012,Joggers,Bottomwear,M,Charcoal,1,53.6,0.0,53.6,Digital Branch,Credit Card,Returning,4.5
+TX-50908,2025-11-30,17:45,PROD-1019,Running Shorts,Activewear,M,Charcoal,1,54.87,0.0,54.87,Los Angeles Branch,Apple Pay,Returning,4.6
+TX-50909,2025-11-30,10:44,PROD-1007,Jeans,Bottomwear,XL,Olive Green,1,41.05,10.26,30.79,Digital Branch,Credit Card,New,3.6
+TX-50910,2025-11-30,13:28,PROD-1012,Joggers,Bottomwear,XL,Charcoal,1,53.6,0.0,53.6,New York Branch,Cash,New,4.4
+TX-50911,2025-11-30,19:55,PROD-1009,Formal Trousers,Bottomwear,M,Olive Green,1,48.81,12.2,36.61,Digital Branch,Cash,Returning,4.2
+TX-50912,2025-11-30,13:39,PROD-1020,Track Jacket,Activewear,M,Navy Blue,1,55.84,0.0,55.84,New York Branch,Cash,New,4.9
+TX-50913,2025-12-01,12:40,PROD-1006,Sweater,Topwear,S,Burgundy,1,30.46,0.0,30.46,New York Branch,Cash,Returning,3.9
+TX-50914,2025-12-01,08:04,PROD-1022,Beanie,Accessories,,Beige,1,16.86,1.69,15.17,Digital Branch,PayPal,Returning,4.7
+TX-50915,2025-12-02,18:25,PROD-1022,Beanie,Accessories,,Olive Green,1,16.86,0.0,16.86,Digital Branch,Cash,New,4.4
+TX-50916,2025-12-02,16:51,PROD-1016,Windbreaker,Outerwear,XS,Beige,1,136.49,0.0,136.49,Digital Branch,Credit Card,New,4.0
+TX-50917,2025-12-02,18:10,PROD-1004,Blouse,Topwear,XL,Beige,1,47.29,0.0,47.29,Digital Branch,Apple Pay,New,4.5
+TX-50918,2025-12-03,10:54,PROD-1018,Sports Bra,Activewear,M,Navy Blue,1,41.35,8.27,33.08,New York Branch,Apple Pay,Returning,4.4
+TX-50919,2025-12-03,18:50,PROD-1020,Track Jacket,Activewear,M,Navy Blue,1,55.84,0.0,55.84,Los Angeles Branch,Apple Pay,Returning,4.5
+TX-50920,2025-12-03,08:08,PROD-1024,Baseball Cap,Accessories,,Navy Blue,1,14.71,0.0,14.71,Digital Branch,PayPal,Returning,4.6
+TX-50921,2025-12-04,11:49,PROD-1010,Shorts,Bottomwear,XL,Classic Matt,1,72.37,0.0,72.37,Digital Branch,Apple Pay,Returning,4.5
+TX-50922,2025-12-04,13:23,PROD-1010,Shorts,Bottomwear,L,Navy Blue,1,72.37,0.0,72.37,Digital Branch,Cash,Returning,4.8
+TX-50923,2025-12-04,17:02,PROD-1013,Denim Jacket,Outerwear,XS,Charcoal,1,146.99,0.0,146.99,Digital Branch,Cash,Returning,4.4
+TX-50924,2025-12-04,10:43,PROD-1003,Formal Shirt,Topwear,S,Black,1,43.4,4.34,39.06,Digital Branch,PayPal,New,4.9
+TX-50925,2025-12-05,13:23,PROD-1010,Shorts,Bottomwear,S,White,1,72.37,0.0,72.37,Digital Branch,PayPal,New,4.5
+TX-50926,2025-12-05,20:04,PROD-1024,Baseball Cap,Accessories,,Charcoal,1,14.71,0.0,14.71,Digital Branch,Credit Card,Returning,4.0
+TX-50927,2025-12-05,10:33,PROD-1013,Denim Jacket,Outerwear,XL,White,1,146.99,0.0,146.99,Digital Branch,Credit Card,New,4.2
+TX-50928,2025-12-06,14:20,PROD-1022,Beanie,Accessories,,White,1,16.86,0.0,16.86,Los Angeles Branch,Credit Card,Returning,4.4
+TX-50929,2025-12-06,12:15,PROD-1006,Sweater,Topwear,S,Beige,1,30.46,0.0,30.46,Los Angeles Branch,Cash,New,4.6
+TX-50930,2025-12-06,08:47,PROD-1012,Joggers,Bottomwear,XXL,Light Blue,1,53.6,0.0,53.6,Digital Branch,Cash,New,3.6
+TX-50931,2025-12-06,15:33,PROD-1019,Running Shorts,Activewear,XL,Classic Matt,2,54.87,27.43,82.31,New York Branch,Cash,Returning,3.9
+TX-50932,2025-12-06,16:07,PROD-1013,Denim Jacket,Outerwear,M,White,1,146.99,14.7,132.29,Digital Branch,Cash,Returning,4.6
+TX-50933,2025-12-06,20:16,PROD-1002,Casual Shirt,Topwear,M,Classic Matt,1,31.87,0.0,31.87,Los Angeles Branch,Credit Card,Returning,3.8
+TX-50934,2025-12-06,15:13,PROD-1011,Skirts,Bottomwear,S,Olive Green,1,72.22,0.0,72.22,Digital Branch,PayPal,Returning,3.7
+TX-50935,2025-12-06,12:44,PROD-1022,Beanie,Accessories,,Olive Green,2,16.86,8.43,25.29,Digital Branch,PayPal,Returning,4.3
+TX-50936,2025-12-06,15:12,PROD-1022,Beanie,Accessories,,Burgundy,1,16.86,0.0,16.86,Digital Branch,Credit Card,Returning,5.0
+TX-50937,2025-12-07,10:54,PROD-1014,Blazer,Outerwear,M,Black,1,86.48,0.0,86.48,New York Branch,PayPal,Returning,4.3
+TX-50938,2025-12-08,15:11,PROD-1011,Skirts,Bottomwear,S,Charcoal,1,72.22,0.0,72.22,Digital Branch,Cash,New,4.9
+TX-50939,2025-12-08,19:28,PROD-1014,Blazer,Outerwear,L,Olive Green,1,86.48,0.0,86.48,New York Branch,Cash,Returning,4.7
+TX-50940,2025-12-08,20:43,PROD-1004,Blouse,Topwear,XXL,White,1,47.29,0.0,47.29,New York Branch,Credit Card,Returning,3.9
+TX-50941,2025-12-08,13:42,PROD-1023,Socks Pack,Accessories,,Navy Blue,2,14.35,0.0,28.7,New York Branch,Credit Card,New,4.7
+TX-50942,2025-12-08,19:04,PROD-1016,Windbreaker,Outerwear,XL,Beige,1,136.49,0.0,136.49,Los Angeles Branch,Apple Pay,Returning,4.2
+TX-50943,2025-12-09,16:18,PROD-1011,Skirts,Bottomwear,XL,Light Blue,1,72.22,0.0,72.22,Digital Branch,PayPal,Returning,4.7
+TX-50944,2025-12-09,12:54,PROD-1013,Denim Jacket,Outerwear,XS,Olive Green,1,146.99,0.0,146.99,Digital Branch,PayPal,New,4.6
+TX-50945,2025-12-10,19:45,PROD-1005,Hoodie,Topwear,XS,Navy Blue,1,35.54,8.88,26.66,Digital Branch,Cash,Returning,4.0
+TX-50946,2025-12-10,19:40,PROD-1022,Beanie,Accessories,,White,1,16.86,0.0,16.86,New York Branch,PayPal,New,3.7
+TX-50947,2025-12-10,20:23,PROD-1007,Jeans,Bottomwear,XS,Classic Matt,1,41.05,0.0,41.05,Digital Branch,Cash,Returning,4.9
+TX-50948,2025-12-11,11:07,PROD-1004,Blouse,Topwear,XS,Light Blue,1,47.29,0.0,47.29,Digital Branch,Credit Card,New,3.7
+TX-50949,2025-12-11,20:08,PROD-1017,Leggings,Activewear,XXL,Beige,1,46.08,11.52,34.56,Los Angeles Branch,Cash,Returning,4.9
+TX-50950,2025-12-11,20:31,PROD-1021,Leather Belt,Accessories,,Olive Green,2,24.97,0.0,49.94,New York Branch,PayPal,New,4.8
+TX-50951,2025-12-11,13:35,PROD-1001,T-Shirt,Topwear,XS,White,1,40.98,0.0,40.98,Digital Branch,Apple Pay,New,4.6
+TX-50952,2025-12-11,13:29,PROD-1020,Track Jacket,Activewear,XS,Black,1,55.84,0.0,55.84,New York Branch,Cash,New,5.0
+TX-50953,2025-12-11,16:08,PROD-1024,Baseball Cap,Accessories,,Olive Green,1,14.71,0.0,14.71,Digital Branch,Apple Pay,New,5.0
+TX-50954,2025-12-12,09:04,PROD-1007,Jeans,Bottomwear,L,Olive Green,1,41.05,0.0,41.05,Los Angeles Branch,PayPal,Returning,4.7
+TX-50955,2025-12-12,14:45,PROD-1001,T-Shirt,Topwear,XL,Beige,1,40.98,0.0,40.98,Digital Branch,Credit Card,Returning,4.0
+TX-50956,2025-12-15,15:33,PROD-1014,Blazer,Outerwear,L,White,1,86.48,0.0,86.48,Los Angeles Branch,Credit Card,Returning,4.7
+TX-50957,2025-12-15,20:26,PROD-1021,Leather Belt,Accessories,,Charcoal,1,24.97,0.0,24.97,New York Branch,Apple Pay,Returning,3.5
+TX-50958,2025-12-16,17:04,PROD-1009,Formal Trousers,Bottomwear,XXL,Classic Matt,1,48.81,12.2,36.61,Los Angeles Branch,Credit Card,Returning,4.3
+TX-50959,2025-12-16,13:41,PROD-1018,Sports Bra,Activewear,L,Navy Blue,1,41.35,0.0,41.35,Digital Branch,Apple Pay,New,4.2
+TX-50960,2025-12-17,15:29,PROD-1011,Skirts,Bottomwear,S,Beige,1,72.22,0.0,72.22,Digital Branch,Cash,Returning,4.5
+TX-50961,2025-12-17,16:22,PROD-1020,Track Jacket,Activewear,M,Burgundy,1,55.84,0.0,55.84,Digital Branch,PayPal,Returning,4.5
+TX-50962,2025-12-17,21:49,PROD-1007,Jeans,Bottomwear,M,Navy Blue,1,41.05,0.0,41.05,New York Branch,Cash,Returning,4.4
+TX-50963,2025-12-17,18:37,PROD-1011,Skirts,Bottomwear,XS,Olive Green,2,72.22,0.0,144.44,Digital Branch,Apple Pay,Returning,4.7
+TX-50964,2025-12-17,20:08,PROD-1013,Denim Jacket,Outerwear,L,Charcoal,1,146.99,29.4,117.59,Digital Branch,Cash,Returning,4.9
+TX-50965,2025-12-17,16:58,PROD-1015,Winter Coat,Outerwear,S,Charcoal,1,139.31,13.93,125.38,Digital Branch,PayPal,Returning,3.7
+TX-50966,2025-12-18,08:53,PROD-1005,Hoodie,Topwear,L,Olive Green,1,35.54,0.0,35.54,Digital Branch,Credit Card,New,3.9
+TX-50967,2025-12-18,16:09,PROD-1006,Sweater,Topwear,XS,Beige,1,30.46,0.0,30.46,Digital Branch,Credit Card,Returning,3.5
+TX-50968,2025-12-19,10:10,PROD-1010,Shorts,Bottomwear,M,Burgundy,1,72.37,0.0,72.37,Digital Branch,Credit Card,Returning,4.8
+TX-50969,2025-12-20,19:14,PROD-1023,Socks Pack,Accessories,,White,1,14.35,0.0,14.35,Digital Branch,Credit Card,Returning,4.3
+TX-50970,2025-12-21,16:57,PROD-1003,Formal Shirt,Topwear,L,Classic Matt,1,43.4,0.0,43.4,New York Branch,Apple Pay,Returning,4.9
+TX-50971,2025-12-22,21:05,PROD-1021,Leather Belt,Accessories,,Olive Green,2,24.97,0.0,49.94,Digital Branch,Cash,Returning,3.8
+TX-50972,2025-12-22,11:40,PROD-1005,Hoodie,Topwear,S,Olive Green,1,35.54,0.0,35.54,Los Angeles Branch,Cash,New,3.6
+TX-50973,2025-12-23,12:08,PROD-1016,Windbreaker,Outerwear,M,Black,1,136.49,0.0,136.49,Digital Branch,Cash,New,4.7
+TX-50974,2025-12-23,12:39,PROD-1007,Jeans,Bottomwear,XS,Black,1,41.05,0.0,41.05,Digital Branch,Cash,Returning,4.9
+TX-50975,2025-12-23,09:32,PROD-1024,Baseball Cap,Accessories,,Classic Matt,1,14.71,0.0,14.71,Los Angeles Branch,PayPal,Returning,4.0
+TX-50976,2025-12-23,10:37,PROD-1004,Blouse,Topwear,L,Beige,1,47.29,0.0,47.29,Digital Branch,Cash,Returning,4.1
+TX-50977,2025-12-23,10:10,PROD-1019,Running Shorts,Activewear,L,White,1,54.87,0.0,54.87,New York Branch,Credit Card,New,3.7
+TX-50978,2025-12-23,17:46,PROD-1010,Shorts,Bottomwear,L,Black,1,72.37,0.0,72.37,Los Angeles Branch,Credit Card,New,4.9
+TX-50979,2025-12-23,17:21,PROD-1017,Leggings,Activewear,L,Light Blue,1,46.08,0.0,46.08,Los Angeles Branch,PayPal,Returning,4.0
+TX-50980,2025-12-23,17:02,PROD-1020,Track Jacket,Activewear,L,Classic Matt,2,55.84,0.0,111.68,Los Angeles Branch,Cash,Returning,4.2
+TX-50981,2025-12-24,21:01,PROD-1016,Windbreaker,Outerwear,XS,White,2,136.49,0.0,272.98,New York Branch,PayPal,New,3.6
+TX-50982,2025-12-24,08:41,PROD-1009,Formal Trousers,Bottomwear,XS,Light Blue,1,48.81,0.0,48.81,Los Angeles Branch,Cash,Returning,4.8
+TX-50983,2025-12-24,17:16,PROD-1022,Beanie,Accessories,,Burgundy,1,16.86,0.0,16.86,Digital Branch,Apple Pay,Returning,3.7
+TX-50984,2025-12-24,11:49,PROD-1022,Beanie,Accessories,,Burgundy,2,16.86,0.0,33.72,Digital Branch,Credit Card,Returning,4.2
+TX-50985,2025-12-25,14:39,PROD-1006,Sweater,Topwear,S,White,1,30.46,0.0,30.46,Digital Branch,PayPal,New,4.5
+TX-50986,2025-12-25,08:31,PROD-1008,Chinos,Bottomwear,S,Beige,1,65.99,0.0,65.99,Los Angeles Branch,Credit Card,Returning,4.6
+TX-50987,2025-12-26,18:34,PROD-1010,Shorts,Bottomwear,M,Olive Green,1,72.37,0.0,72.37,Digital Branch,Credit Card,New,4.9
+TX-50988,2025-12-27,18:19,PROD-1010,Shorts,Bottomwear,S,Classic Matt,1,72.37,0.0,72.37,Los Angeles Branch,Cash,New,4.1
+TX-50989,2025-12-29,11:51,PROD-1001,T-Shirt,Topwear,XL,Charcoal,1,40.98,0.0,40.98,Digital Branch,PayPal,Returning,4.6
+TX-50990,2025-12-29,18:25,PROD-1005,Hoodie,Topwear,XS,Beige,1,35.54,0.0,35.54,New York Branch,Cash,New,3.7
+TX-50991,2025-12-29,15:04,PROD-1013,Denim Jacket,Outerwear,XL,Light Blue,2,146.99,0.0,293.98,Digital Branch,Credit Card,Returning,4.1
+TX-50992,2025-12-30,08:10,PROD-1022,Beanie,Accessories,,Beige,1,16.86,0.0,16.86,Los Angeles Branch,PayPal,Returning,3.6
+TX-50993,2025-12-30,14:30,PROD-1017,Leggings,Activewear,S,Burgundy,1,46.08,0.0,46.08,Digital Branch,PayPal,New,4.2
+TX-50994,2025-12-31,11:21,PROD-1023,Socks Pack,Accessories,,Navy Blue,2,14.35,0.0,28.7,Digital Branch,PayPal,Returning,4.1
+TX-50995,2025-12-31,10:20,PROD-1010,Shorts,Bottomwear,XL,Burgundy,1,72.37,0.0,72.37,Digital Branch,PayPal,New,4.9
+TX-50996,2026-01-01,19:20,PROD-1012,Joggers,Bottomwear,XL,Beige,1,53.6,0.0,53.6,Los Angeles Branch,Cash,New,3.5
+TX-50997,2026-01-01,21:22,PROD-1010,Shorts,Bottomwear,M,Classic Matt,1,72.37,0.0,72.37,Digital Branch,PayPal,New,4.1
+TX-50998,2026-01-01,10:48,PROD-1022,Beanie,Accessories,,Light Blue,3,16.86,0.0,50.58,Los Angeles Branch,Apple Pay,Returning,4.2
+TX-50999,2026-01-01,16:35,PROD-1002,Casual Shirt,Topwear,L,Charcoal,1,31.87,6.37,25.5,Los Angeles Branch,Cash,Returning,4.9
+TX-51000,2026-01-01,13:15,PROD-1007,Jeans,Bottomwear,M,Classic Matt,1,41.05,0.0,41.05,New York Branch,Cash,Returning,4.8
